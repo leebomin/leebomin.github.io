@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css?v=2b52410d">
+<link rel="stylesheet" href="assets/css/style.css?v=f01cebd1">
 </head>
 <body>
 <header class="topbar"><a class="nm" href="index.html">이보민</a><nav><a href="index.html" class=on aria-current=page>About</a><a href="projects.html">Projects</a><a href="cv.html">CV</a></nav><div class="lang"><a href="index.html" lang="ko" class=on>한국어</a><span>/</span><a href="en/index.html" lang="en">English</a></div></header>
@@ -30,8 +30,10 @@
   <div class="photo m" data-src="assets/img/portrait.png" aria-label="이보민 사진. 커서를 올리면 그 주변이, 누르면 사진 전체가 픽셀로 바뀝니다."></div>
   <h1 class="headline"><span class="ko">안녕하세요, 이보민입니다.</span></h1>
   <div class="prose">
-    <p>데이터 누수와 잘못된 실험 결론을 걸러내, 믿고 쓸 수 있는 분석과 모델을 만드는 일을 하고 싶습니다.</p>
-    <p>서울시립대학교에서 도시행정학과 통계학을 전공하고 있습니다(2027.02 졸업 예정).<br>전환율 A/B 테스트, 항공 엔진 정비 시점 예측, 공식 문서 근거 LLM 웹앱에서 데이터 누수와 성급한 실험 결론을 걸러내고, 검증된 결과로 판단하는 기준을 세웠습니다.</p>
+    <p>저는 수치가 좋아 보일 때 그 이유부터 확인하는 사람입니다. 모델과 실험이 내놓은 숫자를 그대로 받아들이지 않고, 어디서 새어 들어온 단서가 있는지 결론을 뒤집을 조건은 없는지 먼저 따집니다.</p>
+    <p>딥페이크 탐지에서는 진짜와 가짜 이미지의 파일 형식이 달라, 모델이 합성 흔적 대신 저장 형식을 보고 있었습니다. 형식을 맞춰 다시 저장하자 주파수만 보는 기준 모델의 AUC는 0.49, 우연과 다를 바 없는 수치로 떨어졌습니다. 그 뒤 후보 12종을 처음 보는 데이터로 다시 세워 골랐습니다.</p>
+    <p>항공 엔진 정비 시점 예측에서는 15~20% 개선이 한 번만 크게 나왔습니다. 스케일러와 특징 선택기가 평가 데이터까지 보고 학습한 탓이었고, 학습 폴드 안에서만 학습하도록 고치자 개선 효과는 사라졌습니다. 숙박 앱 A/B 테스트에서는 결과를 보기 전에 판정 규칙을 고정해, 12일차에 멈췄다면 뒤집혔을 결론을 막았습니다.</p>
+    <p>서울시립대학교에서 도시행정학과 통계학을 전공하고 있습니다(2027.02 졸업 예정).<br>이렇게 믿고 쓸 수 있는 분석과 모델을 만드는 일을 하고 싶습니다.</p>
   </div>
   <div class="tags"><span class="tag">실험 설계</span><span class="tag">모델 평가 · 검증</span><span class="tag">통계 모델링</span><span class="tag">LLM 서비스</span></div>
 </section>
@@ -83,6 +85,6 @@
 </main>
 <aside class="rail" aria-hidden="true"><div class="trail" data-words="AUC|CLIP|conformal|A/B test|SRM|MDE|RAG|MCP|SQL|JOIN|PCA|regression|bootstrap|1D-CNN|leakage|eval set|OOD|p-value|VIF|Cook’s D|delta method|wav2vec2"></div></aside>
 </div>
-<script src="assets/js/main.js?v=f4ee6edf"></script>
+<script src="assets/js/main.js?v=c6396a04"></script>
 </body>
 </html>

@@ -35,8 +35,10 @@ INDEX = dict(title='Bomin Lee · Data Scientist', desc='Data analysis portfolio 
   <div class="photo m" data-src="{{A}}assets/img/portrait.png" aria-label="Photo of Bomin Lee. Tap to turn it into pixel art."></div>
   <h1 class="headline"><span class="ko">Hi, I’m Bomin Lee.</span></h1>
   <div class="prose">
-    <p>I want to build analyses and models people can trust, by filtering out data leakage and wrong experiment conclusions.</p>
-    <p>I study Urban Administration and Statistics at the University of Seoul (graduating Feb 2027).<br>In a conversion A/B test, aircraft engine maintenance timing, and an LLM web app grounded in official documents, I filtered out data leakage and hasty experiment conclusions and set standards for deciding on verified results.</p>
+    <p>When a number looks good, I check why before I trust it. I do not take model or experiment results at face value: I first ask which cue leaked in, and what condition would flip the conclusion.</p>
+    <p>In deepfake detection, real and fake images were saved in different file formats, so the model read the format instead of the traces of synthesis. After re-saving everything in one format, the frequency-only baseline fell to AUC 0.49, no better than chance. I then re-ran the 12 candidates on data they had never seen and picked from there.</p>
+    <p>In aircraft engine maintenance timing, a 15-20% gain appeared in one run only. The scaler and feature selector had been fitted on the evaluation data; once they were fitted inside the training folds alone, the gain disappeared. In an accommodation app A/B test, I fixed the decision rule before looking at the results, which kept me from a conclusion that would have flipped had I stopped on day 12.</p>
+    <p>I study Urban Administration and Statistics at the University of Seoul (graduating Feb 2027).<br>This is how I want to build analyses and models people can trust.</p>
   </div>
   <div class="tags"><span class="tag">Experiment design</span><span class="tag">Model evaluation · validation</span><span class="tag">Statistical modeling</span><span class="tag">LLM services</span></div>
 </section>
@@ -71,13 +73,18 @@ CV_PAGE = dict(title='CV · Bomin Lee', desc='Experience, education, skills and 
 <section class="sec" id="skills">
   <h2 class="sec-t">Skills &amp; Credentials</h2>
   <div class="skills rv">
-    <div><b>SQL</b><span>MySQL · SQLite</span></div>
-    <div><b>Python</b><span>pandas · sklearn · PyTorch</span></div>
-    <div><b>R · SAS</b><span>R · SAS · Jamovi</span></div>
-    <div><b>Tests · Regression</b><span>t-test · regression · VIF</span></div>
-    <div><b>Experiment design</b><span>SRM · MDE · CI</span></div>
-    <div><b>ML · DL</b><span>CLIP · 1D-CNN</span></div>
-    <div><b>LLM · RAG</b><span>RAG · MCP · ChromaDB · Ollama</span></div>
+    <div><b>28,935 real flights · 34 engines</b><span>Engine-level cross-validation for maintenance timing</span></div>
+    <div><b>Accommodation app experiment logs</b><span>Decision rule fixed before estimating the effect</span></div>
+    <div><b>40 speech balloons · official drug documents</b><span>Agreement between LLM judgments and human ratings</span></div>
+  </div>
+  <div class="skills rv">
+    <div><b>SQL</b><span>Order aggregation · funnel analysis (MySQL, SQLite)</span></div>
+    <div><b>Python</b><span>Preprocessing through model training and evaluation (pandas, sklearn, PyTorch)</span></div>
+    <div><b>R · SAS</b><span>Multivariate and regression coursework (R, SAS, Jamovi)</span></div>
+    <div><b>Tests · Regression</b><span>Hypothesis testing and assumption checks (t-test, regression, VIF)</span></div>
+    <div><b>Experiment design</b><span>A/B test decision rules (SRM, MDE, confidence intervals)</span></div>
+    <div><b>ML · DL</b><span>Comparing and selecting multimodal detectors (CLIP, 1D-CNN)</span></div>
+    <div><b>LLM · RAG</b><span>Document-grounded answers and judgment experiments (RAG, MCP, ChromaDB, Ollama)</span></div>
     <div><b>Certificates</b><span>ADsP · SQLD · TEPS 363 · OPIc IH</span></div>
   </div>
 </section>

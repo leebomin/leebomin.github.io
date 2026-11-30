@@ -75,8 +75,10 @@ INDEX = dict(title='이보민 · Data Scientist', desc='이보민의 데이터 �
   <div class="photo m" data-src="{{A}}assets/img/portrait.png" aria-label="이보민 사진. 커서를 올리면 그 주변이, 누르면 사진 전체가 픽셀로 바뀝니다."></div>
   <h1 class="headline"><span class="ko">안녕하세요, 이보민입니다.</span></h1>
   <div class="prose">
-    <p>데이터 누수와 잘못된 실험 결론을 걸러내, 믿고 쓸 수 있는 분석과 모델을 만드는 일을 하고 싶습니다.</p>
-    <p>서울시립대학교에서 도시행정학과 통계학을 전공하고 있습니다(2027.02 졸업 예정).<br>전환율 A/B 테스트, 항공 엔진 정비 시점 예측, 공식 문서 근거 LLM 웹앱에서 데이터 누수와 성급한 실험 결론을 걸러내고, 검증된 결과로 판단하는 기준을 세웠습니다.</p>
+    <p>저는 수치가 좋아 보일 때 그 이유부터 확인하는 사람입니다. 모델과 실험이 내놓은 숫자를 그대로 받아들이지 않고, 어디서 새어 들어온 단서가 있는지 결론을 뒤집을 조건은 없는지 먼저 따집니다.</p>
+    <p>딥페이크 탐지에서는 진짜와 가짜 이미지의 파일 형식이 달라, 모델이 합성 흔적 대신 저장 형식을 보고 있었습니다. 형식을 맞춰 다시 저장하자 주파수만 보는 기준 모델의 AUC는 0.49, 우연과 다를 바 없는 수치로 떨어졌습니다. 그 뒤 후보 12종을 처음 보는 데이터로 다시 세워 골랐습니다.</p>
+    <p>항공 엔진 정비 시점 예측에서는 15~20% 개선이 한 번만 크게 나왔습니다. 스케일러와 특징 선택기가 평가 데이터까지 보고 학습한 탓이었고, 학습 폴드 안에서만 학습하도록 고치자 개선 효과는 사라졌습니다. 숙박 앱 A/B 테스트에서는 결과를 보기 전에 판정 규칙을 고정해, 12일차에 멈췄다면 뒤집혔을 결론을 막았습니다.</p>
+    <p>서울시립대학교에서 도시행정학과 통계학을 전공하고 있습니다(2027.02 졸업 예정).<br>이렇게 믿고 쓸 수 있는 분석과 모델을 만드는 일을 하고 싶습니다.</p>
   </div>
   <div class="tags"><span class="tag">실험 설계</span><span class="tag">모델 평가 · 검증</span><span class="tag">통계 모델링</span><span class="tag">LLM 서비스</span></div>
 </section>
@@ -114,13 +116,18 @@ CV_PAGE = dict(title='CV · 이보민', desc='이보민의 경력 · 학력 · �
 <section class="sec" id="skills">
   <h2 class="sec-t">Skills &amp; Credentials</h2>
   <div class="skills rv">
-    <div><b>SQL</b><span>MySQL · SQLite</span></div>
-    <div><b>Python</b><span>pandas · sklearn · PyTorch</span></div>
-    <div><b>R · SAS</b><span>R · SAS · Jamovi</span></div>
-    <div><b>통계 검정 · 회귀</b><span>t-test · 회귀 · VIF</span></div>
-    <div><b>실험 설계</b><span>SRM · MDE · CI</span></div>
-    <div><b>ML · DL</b><span>CLIP · 1D-CNN</span></div>
-    <div><b>LLM · RAG</b><span>RAG · MCP · ChromaDB · Ollama</span></div>
+    <div><b>실비행 28,935편 · 엔진 34대</b><span>엔진 단위 교차검증으로 정비 시점 결정</span></div>
+    <div><b>숙박 앱 전환 실험 로그</b><span>판정 규칙을 먼저 고정하고 효과 추정</span></div>
+    <div><b>말풍선 40개 · 공식 의약품 문서</b><span>LLM 판정과 사람 평가의 일치도 측정</span></div>
+  </div>
+  <div class="skills rv">
+    <div><b>SQL</b><span>주문 데이터 집계 · 퍼널 분석 (MySQL, SQLite)</span></div>
+    <div><b>Python</b><span>전처리부터 모델 학습 · 평가까지 (pandas, sklearn, PyTorch)</span></div>
+    <div><b>R · SAS</b><span>다변량 · 회귀 분석 과제 (R, SAS, Jamovi)</span></div>
+    <div><b>통계 검정 · 회귀</b><span>가설 검정과 가정 점검 (t-test, 회귀, VIF)</span></div>
+    <div><b>실험 설계</b><span>A/B 테스트 판정 규칙 설계 (SRM, MDE, 신뢰구간)</span></div>
+    <div><b>ML · DL</b><span>멀티모달 탐지 모델 비교 · 선정 (CLIP, 1D-CNN)</span></div>
+    <div><b>LLM · RAG</b><span>공식 문서 근거 응답과 판정 실험 (RAG, MCP, ChromaDB, Ollama)</span></div>
     <div><b>자격 · 어학</b><span>ADsP · SQLD · TEPS 363 · OPIc IH</span></div>
   </div>
 </section>
