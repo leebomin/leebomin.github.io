@@ -33,7 +33,7 @@ MAIN4 = ''.join(_P[:4])
 INDEX = dict(title='Bomin Lee · Data Scientist', desc='Data analysis portfolio of Bomin Lee. Experiment design · model evaluation and validation · statistical modeling · LLM services.', body=f'''
 <section id="about" class="rv">
   <div class="photo m" data-src="{{A}}assets/img/portrait.png" aria-label="Photo of Bomin Lee. Tap to turn it into pixel art."></div>
-  <h1 class="headline"><span class="ko">Hi, I’m Bomin Lee.</span></h1>
+  <h1 class="headline"><span class="ko">Hi, I’m Bomin Lee.</span>{{MK}}</h1>
   <div class="prose">
     <p>When a number looks good, I check why before I trust it. I do not take model or experiment results at face value: I first ask which cue leaked in, and what condition would flip the conclusion.</p>
     <p>In deepfake detection, real and fake images were saved in different file formats, so the model read the format instead of the traces of synthesis. After re-saving everything in one format, the frequency-only baseline fell to AUC 0.49, no better than chance. I then re-ran the 12 candidates on data they had never seen and picked from there.</p>

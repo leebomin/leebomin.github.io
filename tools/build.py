@@ -21,8 +21,9 @@ MONKEY = ('<span class="mk" aria-hidden="true"><svg viewBox="-5.4 2.2 42.8 28.6"
   '<ellipse cx="1.6" cy="17.6" rx="6" ry="6"/><ellipse cx="30.4" cy="17.6" rx="6" ry="6"/></g>'
   '<circle cx="16" cy="16.5" r="13.4" fill="var(--ink)"/>'
   '<path d="M16 16.1C15.1 14 13.7 13 11.8 13C9.4 13 7.6 14.4 7.4 17C7.2 20 8 22.6 9.8 24.6C11.4 26.4 13.6 27.2 16 27.2C18.4 27.2 20.6 26.4 22.2 24.6C24 22.6 24.8 20 24.6 17C24.4 14.4 22.6 13 20.2 13C18.3 13 16.9 14 16 16.1Z" fill="var(--paper)"/>'
-  '<g class="ey" fill="var(--ink)"><circle cx="11.7" cy="18.2" r="2.1"/><circle cx="20.3" cy="18.2" r="2.1"/></g>'
-  '<g class="bl" fill="none" stroke="var(--ink)" stroke-width="1" stroke-linecap="round">'
+  '<g class="ey" fill="var(--ink)"><circle cx="11.8" cy="18.3" r="1.5"/><circle cx="20.2" cy="18.3" r="1.5"/></g>'
+  '<path class="cl" d="M10.4 18.4H13.2M18.8 18.4H21.6" fill="none" stroke="var(--ink)" stroke-width="1.9" stroke-linecap="round"/>'
+  '<g class="bl" fill="none" stroke="#E68AA0" stroke-width="1.3" stroke-linecap="round">'
   '<path d="M8.2 20.8l1.7 1.7M10.5 20.4l1.7 1.7M20 20.8l1.7 1.7M22.3 20.4l1.7 1.7"/></g>'
   '<path d="M12.8 21.8C12.8 24.4 15.6 24.4 16 22.6C16.4 24.4 19.2 24.4 19.2 21.8" fill="none" stroke="var(--ink)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>'
   '</svg></span>')
@@ -77,11 +78,11 @@ def shell(pre, a, main, active, lang, rel):
     icons = (f'<a href="https://github.com/leebomin" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub">{ICON["gh"]}</a>'
              f'<a href="https://velog.io/@leebomin" target="_blank" rel="noopener" aria-label="velog" title="velog">{ICON["velog"]}</a>'
              f'<a href="mailto:ibomin88@gmail.com" aria-label="Email" title="ibomin88@gmail.com">{ICON["mail"]}</a>')
-    return f"""<header class="topbar"><a class="nm" href="{pre}index.html">{name}{MONKEY}</a><nav>{navs}</nav>{langs}</header>
+    return f"""<header class="topbar"><a class="nm" href="{pre}index.html">{name}</a><nav>{navs}</nav>{langs}</header>
 <div class="shell">
 <aside class="side">
   <div>
-    <div class="nmrow"><a class="name" href="{pre}index.html">{name}<small>{sub}</small></a><a class="mkl" href="{pre}index.html" aria-label="{name}">{MONKEY}</a></div>
+    <a class="name" href="{pre}index.html">{name}<small>{sub}</small></a>
     <div class="photo" data-src="{a}assets/img/portrait.png" aria-label="{alt}"></div>
     <nav>{navs}</nav>
   </div>
@@ -99,7 +100,7 @@ def tail(a, script=''):
     return f'<script src="{a}assets/js/main.js?v={V('assets/js/main.js')}"></script>\n{figs}{s}</body>\n</html>\n'
 
 def fix(b, a):
-    return b.replace('{GH}', ICON['gh']).replace('{AR}', ICON['arrow']).replace('{A}', a)
+    return b.replace('{GH}', ICON['gh']).replace('{AR}', ICON['arrow']).replace('{A}', a).replace('{MK}', MONKEY)
 
 n = 0
 for lang, C, sub in [('ko', content, ''), ('en', content_en, 'en')]:

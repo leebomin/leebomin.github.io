@@ -85,7 +85,7 @@ def updates():
 INDEX = dict(title='이보민 · Data Scientist', desc='이보민의 데이터 분석 포트폴리오. 실험 설계 · 모델 평가와 검증 · 통계 모델링 · LLM 서비스.', body=f'''
 <section id="about" class="rv">
   <div class="photo m" data-src="{{A}}assets/img/portrait.png" aria-label="이보민 사진. 커서를 올리면 그 주변이, 누르면 사진 전체가 픽셀로 바뀝니다."></div>
-  <h1 class="headline"><span class="ko">안녕하세요, 이보민입니다.</span></h1>
+  <h1 class="headline"><span class="ko">안녕하세요, 이보민입니다.</span>{{MK}}</h1>
   <div class="prose">
     <p>저는 수치가 좋아 보일 때 그 이유부터 확인하는 사람입니다. 모델과 실험이 내놓은 숫자를 그대로 받아들이지 않고, 어디서 새어 들어온 단서가 있는지 결론을 뒤집을 조건은 없는지 먼저 따집니다.</p>
     <p>딥페이크 탐지에서는 진짜와 가짜 이미지의 파일 형식이 달라, 모델이 합성 흔적 대신 저장 형식을 보고 있었습니다. 형식을 맞춰 다시 저장하자 주파수만 보는 기준 모델의 AUC는 0.49, 우연과 다를 바 없는 수치로 떨어졌습니다. 그 뒤 후보 12종을 처음 보는 데이터로 다시 세워 골랐습니다.</p>
