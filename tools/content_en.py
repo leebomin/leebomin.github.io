@@ -1,16 +1,16 @@
 # English site text. Mirrors content.py; keep facts in sync when editing either file.
-from content import DEMO_P03, stag, thumb, pitem, top, fig, h2, take, rowfig, table, dl
+from content import DEMO_P03, stag, thumb, thumb_bars, thumb_ba, pitem, top, fig, h2, take, rowfig, table, dl
 
 _P = ([
   pitem('P01', "TOBIG'S Multimodal/CV team, 2026", 'Deepfake Detection', 'Multimodal deepfake detection module',
         'AUC on unseen data: image <b>0.907</b>, face 0.858, voice 0.988. Removed a fake cue left in the file format first, then compared 12 candidates.',
-        'works/p01.html', thumb((100, 91, 10, 'f'), 'External AUC · cell=0.01', '0.907')),
+        'works/p01.html', thumb_bars([('image', .907), ('face', .858), ('voice', .988)], 'AUC on unseen data', '0.907')),
   pitem('P02', 'Future Work Experience × Jeju Air, 2026, Bronze', 'Predictive Maintenance', 'When to service an aircraft engine',
         'Simulated probability of failure before service <b>19.6% → 11.9%</b>. A 15–20% gain seen in a single run turned out to be data leakage in the preprocessing; once it was fitted inside the folds, the gain disappeared.',
-        'works/p02.html', thumb((100, 12, 10, 'f'), 'Failure before service · cell=1%', '11.9%'), gh='leebomin/jejuairline'),
+        'works/p02.html', thumb_ba(100, 20, 12, 10, 'Failure before service', '19.6% → 11.9%'), gh='leebomin/jejuairline'),
   pitem('P03', 'NAVER Cloud Agentic AI course, 2026', 'Pill Finder', 'LLM web app grounded in official documents',
         'Emergency detection <b>3/20 → 20/20</b> (demo). Decided first what the model should not do, then evaluated on 40 questions written without seeing the rules.',
-        'works/p03.html', thumb((20, 20, 10, 'f'), 'Emergency questions caught', '20/20'), gh='leebomin/pill-finder', demo=DEMO_P03),
+        'works/p03.html', thumb_ba(20, 3, 20, 10, 'Emergency questions caught', '3/20 → 20/20'), gh='leebomin/pill-finder', demo=DEMO_P03),
   pitem('P04', "TOBIG'S DA track assignment, 2026", 'A/B Testing', 'Conversion experiment for a lodging app',
         'Of a 10.7%p observed gap, the experiment confirmed <b>+2.75%p</b>. Fixing the decision rule in advance avoided the reversed conclusion a day-12 stop would have given.',
         'works/p04.html', thumb((12, 3, 12, 'f'), 'Of a 10.7 observed gap · %p', '+2.75'), gh='leebomin/tobigs-26th'),

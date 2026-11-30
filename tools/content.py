@@ -10,6 +10,18 @@ def thumb(cells, label, value):
     w = min(100, round(84 * cols / rows / 1.68))  # % of thumb inner width, grid height ≈ 84px
     return f'<div class="thumb"><div class="tg" style="width:{w}%" data-cells="{n},{k},{cols},{cls}"></div><div class="tl"><span>{label}</span><b>{value}</b></div></div>'
 
+def thumb_bars(rows, label, value, maxv=1.0):
+    """세 값을 나란히 비교하는 막대. rows = [(이름, 값)]"""
+    bars = ''.join(f'<div class="br"><span>{k}</span><i style="width:{v / maxv * 100:.0f}%"></i></div>' for k, v in rows)
+    return f'<div class="thumb"><div class="bars">{bars}</div><div class="tl"><span>{label}</span><b>{value}</b></div></div>'
+
+
+def thumb_ba(n, a, b, cols, label, value):
+    """전후 비교. 왼쪽은 흐리게, 오른쪽은 진하게."""
+    g = lambda k, cls: f'<div class="tg" data-cells="{n},{k},{cols},{cls}"></div>'
+    return f'<div class="thumb"><div class="ba">{g(a, "g")}<span class="ar">&#8594;</span>{g(b, "f")}</div><div class="tl"><span>{label}</span><b>{value}</b></div></div>'
+
+
 DEMO_P03 = 'https://leebomin.github.io/pill-finder/demo'
 
 def pitem(code, meta, title, ko, line, href, th, gh=None, demo=None):
@@ -28,13 +40,13 @@ def pitem(code, meta, title, ko, line, href, th, gh=None, demo=None):
 _P = ([
   pitem('P01', "TOBIG'S 멀티모달/CV 팀, 2026", 'Deepfake Detection', '멀티모달 딥페이크 탐지 모듈',
         '진짜와 가짜의 파일 형식이 달라서, 모델이 합성 흔적 대신 저장 형식을 보고 있었습니다. 그 단서를 지우고 후보 12종을 같은 기준으로 다시 비교했습니다. 처음 보는 데이터에서 AUC는 이미지 <b>0.907</b>, 얼굴 0.858, 음성 0.988입니다.',
-        'works/p01.html', thumb((100, 91, 10, 'f'), '외부 AUC · 칸=0.01', '0.907')),
+        'works/p01.html', thumb_bars([('이미지', .907), ('얼굴', .858), ('음성', .988)], '처음 보는 데이터 AUC', '0.907')),
   pitem('P02', '미래내일 일경험 × 제주항공, 2026, 동상', 'Predictive Maintenance', '항공 엔진 정비 시점 결정',
         '단거리 데이터에 가중치를 주자 성능이 15~20% 좋아졌습니다. 팀원들 결과와 너무 달라 평가 과정을 처음부터 다시 짚었더니, 전처리가 평가 데이터까지 보고 학습하고 있었습니다. 고치자 개선 효과는 사라졌고, 최종 모델은 시뮬레이션 정비 전 고장 확률을 <b>19.6%에서 11.9%</b>로 낮췄습니다.',
-        'works/p02.html', thumb((100, 12, 10, 'f'), '정비 전 고장 · 칸=1%', '11.9%'), gh='leebomin/jejuairline'),
+        'works/p02.html', thumb_ba(100, 20, 12, 10, '정비 전 고장', '19.6% → 11.9%'), gh='leebomin/jejuairline'),
   pitem('P03', '네이버클라우드 에이전틱 AI 과정, 2026', 'Pill Finder', '공식 문서 근거 LLM 웹앱',
         '규칙을 고칠 때마다 직접 만든 질문으로 확인하면 착시가 생깁니다. 규칙을 보지 않은 질문 40개를 먼저 고정해두고 쟀고, 응급 질문 감지가 <b>3/20에서 20/20</b>이 됐습니다(데모).',
-        'works/p03.html', thumb((20, 20, 10, 'f'), '응급 질문 감지', '20/20'), gh='leebomin/pill-finder', demo=DEMO_P03),
+        'works/p03.html', thumb_ba(20, 3, 20, 10, '응급 질문 감지', '3/20 → 20/20'), gh='leebomin/pill-finder', demo=DEMO_P03),
   pitem('P04', "TOBIG'S DA 트랙 과제, 2026", 'A/B Testing', '숙박 앱 전환율 실험',
         '12일차에 멈췄다면 출시하지 않는다는 결론이었습니다. 결과를 보기 전에 21일 판정 규칙을 고정해둔 덕에 <b>+2.75%p</b>로 끝났습니다.',
         'works/p04.html', thumb((12, 3, 12, 'f'), '관찰 격차 10.7 중 · %p', '+2.75'), gh='leebomin/tobigs-26th'),
@@ -80,7 +92,7 @@ INDEX = dict(title='이보민 · Data Scientist', desc='이보민의 데이터 �
     <p>항공 엔진 정비 시점 예측에서는 15~20% 개선이 한 번만 크게 나왔습니다. 스케일러와 특징 선택기가 평가 데이터까지 보고 학습한 탓이었고, 학습 폴드 안에서만 학습하도록 고치자 개선 효과는 사라졌습니다. 숙박 앱 A/B 테스트에서는 결과를 보기 전에 판정 규칙을 고정해, 12일차에 멈췄다면 뒤집혔을 결론을 막았습니다.</p>
     <p>서울시립대학교에서 도시행정학과 통계학을 전공하고 있습니다(2027.02 졸업 예정).<br>이렇게 믿고 쓸 수 있는 분석과 모델을 만드는 일을 하고 싶습니다.</p>
   </div>
-  <div class="tags"><span class="tag">실험 설계</span><span class="tag">모델 평가 · 검증</span><span class="tag">통계 모델링</span><span class="tag">LLM 서비스</span></div>
+  <div class="tags"><span class="tag">실험 설계</span><span class="tag">모델 평가와 검증</span><span class="tag">통계 모델링</span><span class="tag">LLM 서비스</span></div>
 </section>
 
 
@@ -242,7 +254,7 @@ PAGES['p02.html'] = dict(title='Predictive Maintenance', desc='엔진 잔여수�
 <p class="scope rv"><span class="label">Scope</span>운영 배포가 아닌 PoC입니다. N-CMAPSS는 NASA 시뮬레이션 데이터이고, 엔진 34대 정책 시뮬레이션은 표본이 작아 참고치로만 봅니다.</p>
 <div class="body">
 <p class="rv">정비가 늦으면 결함이 생기고, 너무 잦으면 비용이 듭니다. 엔진 잔여수명을 숫자 하나가 아니라 <b>확률분포</b>로 예측하고, 이 비대칭을 반영해 <b>정비 시점</b>을 정하는 PoC를 만들었습니다. 데이터는 NASA 시뮬레이션인 N-CMAPSS 엔진 34대와 NGAFID 실비행 28,935편입니다.</p>
-{fig([('정비 전 고장 확률', '칸 하나 = 1%', '<div class="waffles"><div><div data-cells="100,0,10,"></div><p class="w-l">기존 정책</p><p class="w-v dim">19.6%</p></div><div><div data-cells="100,0,10,"></div><p class="w-l">확률 보정 후</p><p class="w-v">11.9%</p></div><p class="w-txt fig-note">100번 정비 결정 중 정비하기 전에 고장 나는 경우가 약 20번에서 12번으로 줄었습니다.</p></div>')])}
+{fig([('정비 전 고장', '칸 하나 = 1%', '<div class="waffles"><div><div data-cells="100,0,10,"></div><p class="w-l">기존 정책</p><p class="w-v dim">19.6%</p></div><div><div data-cells="100,0,10,"></div><p class="w-l">확률 보정 후</p><p class="w-v">11.9%</p></div><p class="w-txt fig-note">100번 정비 결정 중 정비하기 전에 고장 나는 경우가 약 20번에서 12번으로 줄었습니다.</p></div>')])}
 
 {h2('What I did', '한 일')}
 <ol class="steps rv">

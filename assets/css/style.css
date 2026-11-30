@@ -288,3 +288,20 @@ figcaption{margin-top:9px;font-size:13px;color:var(--mute);line-height:1.65}
 }
 .scope{margin:-8px 0 22px;padding:10px 14px;border:1px dashed var(--line);font-size:13px;line-height:1.7;color:var(--ink-2)}
 .scope .label{display:inline-block;margin-right:10px}
+
+/* 카드 썸네일 변형: 비교 막대 / 전후 비교 */
+.thumb .bars{width:100%;display:flex;flex-direction:column;gap:9px}
+.thumb .br{display:flex;align-items:center;gap:8px;font-family:var(--body);font-size:10.5px;color:var(--mute)}
+.thumb .br>span{width:42px;flex:none;text-align:right;white-space:nowrap}
+.thumb .br>i{display:block;height:9px;background:var(--ink)}
+.thumb .ba{width:100%;display:flex;align-items:center;justify-content:center;gap:12px}
+.thumb .ba .tg{margin:0;flex:1 1 0}
+.thumb .tl b{white-space:nowrap}
+.thumb .ba .ar{font-family:var(--mono);font-size:12px;color:var(--mute);flex:none}
+/* 카드마다 핵심 수치 하나만 포인트 색 */
+.pinfo p b{color:var(--accent)}
+/* 태그: 네모 칩 대신 가는 구분선 */
+.tags{gap:0}
+.tag{border:0;padding:0 14px;border-right:1px solid var(--line-2)}
+.tag:first-child{padding-left:0}
+.tag:last-child{border-right:0;padding-right:0}
