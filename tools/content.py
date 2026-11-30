@@ -100,6 +100,7 @@ PROJECTS_PAGE = dict(title='Projects · 이보민', desc='이보민의 프로젝
 
 CV_PAGE = dict(title='CV · 이보민', desc='이보민의 경력 · 학력 · 기술 · 자격.', body=f'''
 <h1 class="pg-t rv">CV</h1>
+<p class="more rv"><a href="assets/resume.pdf" target="_blank" rel="noopener">이력서 · 경력기술서 PDF {'{AR}'}</a></p>
 <section class="sec" id="experience" style="padding-top:0">
   <h2 class="sec-t">Experience</h2>
   <ul class="rows rv">

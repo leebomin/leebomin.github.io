@@ -57,6 +57,7 @@ PROJECTS_PAGE = dict(title='Projects · Bomin Lee', desc='Projects by Bomin Lee:
 
 CV_PAGE = dict(title='CV · Bomin Lee', desc='Experience, education, skills and certificates of Bomin Lee.', body='''
 <h1 class="pg-t rv">CV</h1>
+<p class="more rv"><a href="../assets/resume.pdf" target="_blank" rel="noopener">Resume · project details (PDF, Korean) {AR}</a></p>
 <section class="sec" id="experience" style="padding-top:0">
   <h2 class="sec-t">Experience</h2>
   <ul class="rows rv">
