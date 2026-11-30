@@ -26,29 +26,29 @@ def pitem(code, meta, title, ko, line, href, th, gh=None, demo=None):
 </article>'''
 
 _P = ([
-  pitem('P01', "TOBIG'S · 멀티모달/CV 팀 · 2026", 'Deepfake Detection', '멀티모달 딥페이크 탐지 모듈',
-        '처음 보는 데이터에서 AUC 이미지 <b>0.907</b> · 얼굴 0.858 · 음성 0.988. 파일 형식에 남은 가짜 단서를 먼저 지우고, 후보 12종을 비교해 골랐습니다.',
+  pitem('P01', "TOBIG'S 멀티모달/CV 팀, 2026", 'Deepfake Detection', '멀티모달 딥페이크 탐지 모듈',
+        '진짜와 가짜의 파일 형식이 달라서, 모델이 합성 흔적 대신 저장 형식을 보고 있었습니다. 그 단서를 지우고 후보 12종을 같은 기준으로 다시 비교했습니다. 처음 보는 데이터에서 AUC는 이미지 <b>0.907</b>, 얼굴 0.858, 음성 0.988입니다.',
         'works/p01.html', thumb((100, 91, 10, 'f'), '외부 AUC · 칸=0.01', '0.907')),
-  pitem('P02', '미래내일 일경험 · 제주항공 · 2026 · 동상', 'Predictive Maintenance', '항공 엔진 정비 시점 결정',
-        '시뮬레이션 정비 전 고장 확률 <b>19.6% → 11.9%</b>. 한 실행에서만 크게 보인 15~20% 개선이 데이터 누수였음을 찾아 바로잡았습니다.',
+  pitem('P02', '미래내일 일경험 × 제주항공, 2026, 동상', 'Predictive Maintenance', '항공 엔진 정비 시점 결정',
+        '단거리 데이터에 가중치를 주자 성능이 15~20% 좋아졌습니다. 팀원들 결과와 너무 달라 평가 과정을 처음부터 다시 짚었더니, 전처리가 평가 데이터까지 보고 학습하고 있었습니다. 고치자 개선 효과는 사라졌고, 최종 모델은 시뮬레이션 정비 전 고장 확률을 <b>19.6%에서 11.9%</b>로 낮췄습니다.',
         'works/p02.html', thumb((100, 12, 10, 'f'), '정비 전 고장 · 칸=1%', '11.9%'), gh='leebomin/jejuairline'),
-  pitem('P03', '네이버클라우드 에이전틱 AI 과정 · 2026', 'Pill Finder', '공식 문서 근거 LLM 웹앱',
-        '응급 질문 감지 <b>3/20 → 20/20</b>(데모). 모델에게 맡기지 않을 것부터 정하고, 규칙을 보지 않은 질문 40개로 평가했습니다.',
+  pitem('P03', '네이버클라우드 에이전틱 AI 과정, 2026', 'Pill Finder', '공식 문서 근거 LLM 웹앱',
+        '규칙을 고칠 때마다 직접 만든 질문으로 확인하면 착시가 생깁니다. 규칙을 보지 않은 질문 40개를 먼저 고정해두고 쟀고, 응급 질문 감지가 <b>3/20에서 20/20</b>이 됐습니다(데모).',
         'works/p03.html', thumb((20, 20, 10, 'f'), '응급 질문 감지', '20/20'), gh='leebomin/pill-finder', demo=DEMO_P03),
-  pitem('P04', "TOBIG'S · DA 트랙 과제 · 2026", 'A/B Testing', '숙박 앱 전환율 실험',
-        '관찰 격차 10.7%p 중 실험으로 확인된 효과 <b>+2.75%p</b>. 결과를 보기 전에 판정 규칙을 고정해, 12일차에 멈췄다면 뒤집혔을 결론을 막았습니다.',
+  pitem('P04', "TOBIG'S DA 트랙 과제, 2026", 'A/B Testing', '숙박 앱 전환율 실험',
+        '12일차에 멈췄다면 출시하지 않는다는 결론이었습니다. 결과를 보기 전에 21일 판정 규칙을 고정해둔 덕에 <b>+2.75%p</b>로 끝났습니다.',
         'works/p04.html', thumb((12, 3, 12, 'f'), '관찰 격차 10.7 중 · %p', '+2.75'), gh='leebomin/tobigs-26th'),
-  pitem('P05', "TOBIG'S · SQL 과제 · 2026", 'Join Fan-out', 'Olist 이커머스 SQL 분석',
-        'JOIN 한 번으로 결제금액 <b>28.23% 과대 집계</b>. 주문 단위로 먼저 집계한 뒤 결합해 행 수를 다시 맞췄습니다.',
+  pitem('P05', "TOBIG'S SQL 과제, 2026", 'Join Fan-out', 'Olist 이커머스 SQL 분석',
+        'JOIN 한 번에 결제금액이 <b>28.23%</b> 부풀었습니다.',
         'works/more.html#p05', thumb((100, 28, 10, 'f'), '과대 집계 · 칸=1%', '+28.23%'), gh='leebomin/tobigs-26th'),
-  pitem('P06', '도시조사방법론 · 팀 · 2023', 'Effect Size', '비수도권 대학 쇠퇴현황 분석',
-        '격차는 뚜렷했지만(p&lt;0.001) 청년 순이동에 대한 설명력은 11%였습니다.',
+  pitem('P06', '도시조사방법론, 팀 과제, 2023', 'Effect Size', '비수도권 대학 쇠퇴현황 분석',
+        '격차는 뚜렷했지만 청년 순이동을 설명한 몫은 11%뿐이었습니다.',
         'works/more.html#p06', thumb((100, 11, 10, 'f'), '설명력 R² · 칸=1%', '0.11')),
-  pitem('P07', '다변량통계학 · 개인 · 2024', 'Definition Bias', '지방소멸위험지수 다변량 분석',
+  pitem('P07', '다변량통계학, 개인 과제, 2024', 'Definition Bias', '지방소멸위험지수 다변량 분석',
         '가장 큰 요인이 계산식의 공통 분모 때문일 수 있음을 짚었습니다.',
         'works/more.html#p07', thumb((100, 85, 10, 'f'), 'PC1–4 누적 · 칸=1%', '85.3%')),
-  pitem('P08', '회귀분석1 · 개인 · 2024', 'Influence', '빈집 비율 회귀 진단',
-        '영향점 12곳을 빼면 바뀌는 값을 흔들림의 크기로 보고했습니다.',
+  pitem('P08', '회귀분석1, 개인 과제, 2024', 'Influence', '빈집 비율 회귀 진단',
+        '영향점 12곳을 빼면 결과가 얼마나 흔들리는지 함께 적었습니다.',
         'works/more.html#p08', thumb((261, 12, 29, 'f'), '영향점 · 시군구 261', '12')),
 ])
 PROJECTS = ''.join(_P)
@@ -99,8 +99,7 @@ PROJECTS_PAGE = dict(title='Projects · 이보민', desc='이보민의 프로젝
 ''')
 
 CV_PAGE = dict(title='CV · 이보민', desc='이보민의 경력 · 학력 · 기술 · 자격.', body=f'''
-<h1 class="pg-t rv">CV</h1>
-<p class="more rv"><a href="assets/resume.pdf" target="_blank" rel="noopener">이력서 · 경력기술서 PDF {'{AR}'}</a></p>
+<div class="rv" style="display:flex;align-items:baseline;gap:28px;margin:0 0 32px"><h1 class="pg-t" style="margin:0">CV</h1><span class="more" style="margin:0"><a href="assets/resume.pdf" target="_blank" rel="noopener">이력서와 경력기술서 PDF {'{AR}'}</a></span></div>
 <section class="sec" id="experience" style="padding-top:0">
   <h2 class="sec-t">Experience</h2>
   <ul class="rows rv">

@@ -31,61 +31,61 @@
   <a class="cover" href="works/p01.html" aria-label="Deepfake Detection 멀티모달 딥페이크 탐지 모듈"></a>
   <div class="thumb"><div class="tg" style="width:50%" data-cells="100,91,10,f"></div><div class="tl"><span>외부 AUC · 칸=0.01</span><b>0.907</b></div></div>
   <div class="pinfo">
-    <div class="badge"><span class="k">P01</span>TOBIG'S · 멀티모달/CV 팀 · 2026</div>
+    <div class="badge"><span class="k">P01</span>TOBIG'S 멀티모달/CV 팀, 2026</div>
     <h3>Deepfake Detection<span class="ko">멀티모달 딥페이크 탐지 모듈</span></h3>
-    <p>처음 보는 데이터에서 AUC 이미지 <b>0.907</b> · 얼굴 0.858 · 음성 0.988. 파일 형식에 남은 가짜 단서를 먼저 지우고, 후보 12종을 비교해 골랐습니다.</p>
+    <p>진짜와 가짜의 파일 형식이 달라서, 모델이 합성 흔적 대신 저장 형식을 보고 있었습니다. 그 단서를 지우고 후보 12종을 같은 기준으로 다시 비교했습니다. 처음 보는 데이터에서 AUC는 이미지 <b>0.907</b>, 얼굴 0.858, 음성 0.988입니다.</p>
     
   </div>
 </article><article class="pitem rv">
   <a class="cover" href="works/p02.html" aria-label="Predictive Maintenance 항공 엔진 정비 시점 결정"></a>
   <div class="thumb"><div class="tg" style="width:50%" data-cells="100,12,10,f"></div><div class="tl"><span>정비 전 고장 · 칸=1%</span><b>11.9%</b></div></div>
   <div class="pinfo">
-    <div class="badge"><span class="k">P02</span>미래내일 일경험 · 제주항공 · 2026 · 동상</div>
+    <div class="badge"><span class="k">P02</span>미래내일 일경험 × 제주항공, 2026, 동상</div>
     <h3>Predictive Maintenance<span class="ko">항공 엔진 정비 시점 결정</span></h3>
-    <p>시뮬레이션 정비 전 고장 확률 <b>19.6% → 11.9%</b>. 한 실행에서만 크게 보인 15~20% 개선이 데이터 누수였음을 찾아 바로잡았습니다.</p>
+    <p>단거리 데이터에 가중치를 주자 성능이 15~20% 좋아졌습니다. 팀원들 결과와 너무 달라 평가 과정을 처음부터 다시 짚었더니, 전처리가 평가 데이터까지 보고 학습하고 있었습니다. 고치자 개선 효과는 사라졌고, 최종 모델은 시뮬레이션 정비 전 고장 확률을 <b>19.6%에서 11.9%</b>로 낮췄습니다.</p>
     <div class="small-tags"><a class="stag" href="https://github.com/leebomin/jejuairline" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>GitHub</a></div>
   </div>
 </article><article class="pitem rv">
   <a class="cover" href="works/p03.html" aria-label="Pill Finder 공식 문서 근거 LLM 웹앱"></a>
   <div class="thumb"><div class="tg" style="width:100%" data-cells="20,20,10,f"></div><div class="tl"><span>응급 질문 감지</span><b>20/20</b></div></div>
   <div class="pinfo">
-    <div class="badge"><span class="k">P03</span>네이버클라우드 에이전틱 AI 과정 · 2026</div>
+    <div class="badge"><span class="k">P03</span>네이버클라우드 에이전틱 AI 과정, 2026</div>
     <h3>Pill Finder<span class="ko">공식 문서 근거 LLM 웹앱</span></h3>
-    <p>응급 질문 감지 <b>3/20 → 20/20</b>(데모). 모델에게 맡기지 않을 것부터 정하고, 규칙을 보지 않은 질문 40개로 평가했습니다.</p>
+    <p>규칙을 고칠 때마다 직접 만든 질문으로 확인하면 착시가 생깁니다. 규칙을 보지 않은 질문 40개를 먼저 고정해두고 쟀고, 응급 질문 감지가 <b>3/20에서 20/20</b>이 됐습니다(데모).</p>
     <div class="small-tags"><a class="stag" href="https://leebomin.github.io/pill-finder/demo" target="_blank" rel="noopener"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M3 9l6-6M4 3h5v5"/></svg>Demo</a><a class="stag" href="https://github.com/leebomin/pill-finder" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>GitHub</a></div>
   </div>
 </article><article class="pitem rv">
   <a class="cover" href="works/p04.html" aria-label="A/B Testing 숙박 앱 전환율 실험"></a>
   <div class="thumb"><div class="tg" style="width:100%" data-cells="12,3,12,f"></div><div class="tl"><span>관찰 격차 10.7 중 · %p</span><b>+2.75</b></div></div>
   <div class="pinfo">
-    <div class="badge"><span class="k">P04</span>TOBIG'S · DA 트랙 과제 · 2026</div>
+    <div class="badge"><span class="k">P04</span>TOBIG'S DA 트랙 과제, 2026</div>
     <h3>A/B Testing<span class="ko">숙박 앱 전환율 실험</span></h3>
-    <p>관찰 격차 10.7%p 중 실험으로 확인된 효과 <b>+2.75%p</b>. 결과를 보기 전에 판정 규칙을 고정해, 12일차에 멈췄다면 뒤집혔을 결론을 막았습니다.</p>
+    <p>12일차에 멈췄다면 출시하지 않는다는 결론이었습니다. 결과를 보기 전에 21일 판정 규칙을 고정해둔 덕에 <b>+2.75%p</b>로 끝났습니다.</p>
     <div class="small-tags"><a class="stag" href="https://github.com/leebomin/tobigs-26th" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>GitHub</a></div>
   </div>
 </article><article class="pitem rv">
   <a class="cover" href="works/more.html#p05" aria-label="Join Fan-out Olist 이커머스 SQL 분석"></a>
   <div class="thumb"><div class="tg" style="width:50%" data-cells="100,28,10,f"></div><div class="tl"><span>과대 집계 · 칸=1%</span><b>+28.23%</b></div></div>
   <div class="pinfo">
-    <div class="badge"><span class="k">P05</span>TOBIG'S · SQL 과제 · 2026</div>
+    <div class="badge"><span class="k">P05</span>TOBIG'S SQL 과제, 2026</div>
     <h3>Join Fan-out<span class="ko">Olist 이커머스 SQL 분석</span></h3>
-    <p>JOIN 한 번으로 결제금액 <b>28.23% 과대 집계</b>. 주문 단위로 먼저 집계한 뒤 결합해 행 수를 다시 맞췄습니다.</p>
+    <p>JOIN 한 번에 결제금액이 <b>28.23%</b> 부풀었습니다.</p>
     <div class="small-tags"><a class="stag" href="https://github.com/leebomin/tobigs-26th" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>GitHub</a></div>
   </div>
 </article><article class="pitem rv">
   <a class="cover" href="works/more.html#p06" aria-label="Effect Size 비수도권 대학 쇠퇴현황 분석"></a>
   <div class="thumb"><div class="tg" style="width:50%" data-cells="100,11,10,f"></div><div class="tl"><span>설명력 R² · 칸=1%</span><b>0.11</b></div></div>
   <div class="pinfo">
-    <div class="badge"><span class="k">P06</span>도시조사방법론 · 팀 · 2023</div>
+    <div class="badge"><span class="k">P06</span>도시조사방법론, 팀 과제, 2023</div>
     <h3>Effect Size<span class="ko">비수도권 대학 쇠퇴현황 분석</span></h3>
-    <p>격차는 뚜렷했지만(p&lt;0.001) 청년 순이동에 대한 설명력은 11%였습니다.</p>
+    <p>격차는 뚜렷했지만 청년 순이동을 설명한 몫은 11%뿐이었습니다.</p>
     
   </div>
 </article><article class="pitem rv">
   <a class="cover" href="works/more.html#p07" aria-label="Definition Bias 지방소멸위험지수 다변량 분석"></a>
   <div class="thumb"><div class="tg" style="width:50%" data-cells="100,85,10,f"></div><div class="tl"><span>PC1–4 누적 · 칸=1%</span><b>85.3%</b></div></div>
   <div class="pinfo">
-    <div class="badge"><span class="k">P07</span>다변량통계학 · 개인 · 2024</div>
+    <div class="badge"><span class="k">P07</span>다변량통계학, 개인 과제, 2024</div>
     <h3>Definition Bias<span class="ko">지방소멸위험지수 다변량 분석</span></h3>
     <p>가장 큰 요인이 계산식의 공통 분모 때문일 수 있음을 짚었습니다.</p>
     
@@ -94,9 +94,9 @@
   <a class="cover" href="works/more.html#p08" aria-label="Influence 빈집 비율 회귀 진단"></a>
   <div class="thumb"><div class="tg" style="width:100%" data-cells="261,12,29,f"></div><div class="tl"><span>영향점 · 시군구 261</span><b>12</b></div></div>
   <div class="pinfo">
-    <div class="badge"><span class="k">P08</span>회귀분석1 · 개인 · 2024</div>
+    <div class="badge"><span class="k">P08</span>회귀분석1, 개인 과제, 2024</div>
     <h3>Influence<span class="ko">빈집 비율 회귀 진단</span></h3>
-    <p>영향점 12곳을 빼면 바뀌는 값을 흔들림의 크기로 보고했습니다.</p>
+    <p>영향점 12곳을 빼면 결과가 얼마나 흔들리는지 함께 적었습니다.</p>
     
   </div>
 </article></div>

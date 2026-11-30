@@ -2,25 +2,25 @@
 from content import DEMO_P03, stag, thumb, pitem, top, fig, h2, take, rowfig, table, dl
 
 _P = ([
-  pitem('P01', "TOBIG'S · Multimodal/CV team · 2026", 'Deepfake Detection', 'Multimodal deepfake detection module',
-        'AUC on unseen data: image <b>0.907</b> · face 0.858 · voice 0.988. Removed a fake cue left in the file format first, then compared 12 candidates.',
+  pitem('P01', "TOBIG'S Multimodal/CV team, 2026", 'Deepfake Detection', 'Multimodal deepfake detection module',
+        'AUC on unseen data: image <b>0.907</b>, face 0.858, voice 0.988. Removed a fake cue left in the file format first, then compared 12 candidates.',
         'works/p01.html', thumb((100, 91, 10, 'f'), 'External AUC · cell=0.01', '0.907')),
-  pitem('P02', 'Future Work Experience · Jeju Air · 2026 · Bronze', 'Predictive Maintenance', 'When to service an aircraft engine',
-        'Simulated probability of failure before service <b>19.6% → 11.9%</b>. Found that a 15–20% gain seen in a single run was data leakage, and fixed it.',
+  pitem('P02', 'Future Work Experience × Jeju Air, 2026, Bronze', 'Predictive Maintenance', 'When to service an aircraft engine',
+        'Simulated probability of failure before service <b>19.6% → 11.9%</b>. A 15–20% gain seen in a single run turned out to be data leakage in the preprocessing; once it was fitted inside the folds, the gain disappeared.',
         'works/p02.html', thumb((100, 12, 10, 'f'), 'Failure before service · cell=1%', '11.9%'), gh='leebomin/jejuairline'),
-  pitem('P03', 'NAVER Cloud Agentic AI course · 2026', 'Pill Finder', 'LLM web app grounded in official documents',
+  pitem('P03', 'NAVER Cloud Agentic AI course, 2026', 'Pill Finder', 'LLM web app grounded in official documents',
         'Emergency detection <b>3/20 → 20/20</b> (demo). Decided first what the model should not do, then evaluated on 40 questions written without seeing the rules.',
         'works/p03.html', thumb((20, 20, 10, 'f'), 'Emergency questions caught', '20/20'), gh='leebomin/pill-finder', demo=DEMO_P03),
-  pitem('P04', "TOBIG'S · DA track assignment · 2026", 'A/B Testing', 'Conversion experiment for a lodging app',
+  pitem('P04', "TOBIG'S DA track assignment, 2026", 'A/B Testing', 'Conversion experiment for a lodging app',
         'Of a 10.7%p observed gap, the experiment confirmed <b>+2.75%p</b>. Fixing the decision rule in advance avoided the reversed conclusion a day-12 stop would have given.',
         'works/p04.html', thumb((12, 3, 12, 'f'), 'Of a 10.7 observed gap · %p', '+2.75'), gh='leebomin/tobigs-26th'),
-  pitem('P05', "TOBIG'S · SQL assignment · 2026", 'Join Fan-out', 'Olist e-commerce SQL analysis',
+  pitem('P05', "TOBIG'S SQL assignment, 2026", 'Join Fan-out', 'Olist e-commerce SQL analysis',
         'One JOIN <b>over-counted payments by 28.23%</b>. Aggregated to order level before joining and re-checked row counts.',
         'works/more.html#p05', thumb((100, 28, 10, 'f'), 'Over-count · cell=1%', '+28.23%'), gh='leebomin/tobigs-26th'),
-  pitem('P06', 'Urban Research Methods · team · 2023', 'Effect Size', 'Decline of universities outside the capital region',
+  pitem('P06', 'Urban Research Methods, team, 2023', 'Effect Size', 'Decline of universities outside the capital region',
         'The gap was clear (p&lt;0.001), yet it explained only 11% of young people’s net migration.',
         'works/more.html#p06', thumb((100, 11, 10, 'f'), 'Explained R² · cell=1%', '0.11')),
-  pitem('P07', 'Multivariate Statistics · solo · 2024', 'Definition Bias', 'Multivariate analysis of the local extinction index',
+  pitem('P07', 'Multivariate Statistics, solo, 2024', 'Definition Bias', 'Multivariate analysis of the local extinction index',
         'Showed that the strongest factor may come from a denominator shared with the index formula.',
         'works/more.html#p07', thumb((100, 85, 10, 'f'), 'PC1–4 cumulative · cell=1%', '85.3%')),
   pitem('P08', 'Regression Analysis I · solo · 2024', 'Influence', 'Regression diagnostics for vacant-house rates',
@@ -56,8 +56,7 @@ PROJECTS_PAGE = dict(title='Projects · Bomin Lee', desc='Projects by Bomin Lee:
 ''')
 
 CV_PAGE = dict(title='CV · Bomin Lee', desc='Experience, education, skills and certificates of Bomin Lee.', body='''
-<h1 class="pg-t rv">CV</h1>
-<p class="more rv"><a href="../assets/resume.pdf" target="_blank" rel="noopener">Resume · project details (PDF, Korean) {AR}</a></p>
+<div class="rv" style="display:flex;align-items:baseline;gap:28px;margin:0 0 32px"><h1 class="pg-t" style="margin:0">CV</h1><span class="more" style="margin:0"><a href="../assets/resume.pdf" target="_blank" rel="noopener">Resume and project details (PDF, Korean) {AR}</a></span></div>
 <section class="sec" id="experience" style="padding-top:0">
   <h2 class="sec-t">Experience</h2>
   <ul class="rows rv">
