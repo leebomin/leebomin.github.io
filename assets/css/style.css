@@ -328,11 +328,11 @@ figcaption{margin-top:9px;font-size:13px;color:var(--mute);line-height:1.65}
 /* 인사말 옆 원숭이. 눈은 커서를 따라가고, 올리면 눈을 감고 볼에 사선이 뜬다 */
 .mk{display:inline-block;width:80px;margin-left:14px;vertical-align:-12px}
 .mk svg{display:block;width:100%;height:auto;overflow:visible}
-.mk .ey{opacity:0;transition:transform .12s ease-out,opacity .18s}
-.mk .cl{opacity:1;transition:opacity .18s}
+.mk .ey{opacity:0;transition:transform .12s ease-out,opacity .6s ease .22s}
+.mk .cl{opacity:1;transition:opacity .6s ease .22s}
 .mk .bl{opacity:0;transition:opacity .18s}
-.mk.aw .ey{opacity:1}
-.mk.aw .cl{opacity:0}
+.mk.aw .ey{opacity:1;transition:transform .12s ease-out,opacity .16s}
+.mk.aw .cl{opacity:0;transition:opacity .16s}
 .mk:hover .ey,.mk.aw:hover .ey{opacity:0}
 .mk:hover .cl,.mk.aw:hover .cl{opacity:1}
 .mk:hover .bl{opacity:1}
