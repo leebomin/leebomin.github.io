@@ -16,6 +16,17 @@ ICON = {
  'arrow': '<svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M3 9l6-6M4 3h5v5"/></svg>',
 }
 
+MONKEY = ('<span class="mk" aria-hidden="true"><svg viewBox="-5.4 2.2 42.8 28.6" xmlns="http://www.w3.org/2000/svg">'
+  '<g fill="var(--paper)" stroke="var(--ink)" stroke-width="2.4">'
+  '<ellipse cx="1.6" cy="17.6" rx="6" ry="6"/><ellipse cx="30.4" cy="17.6" rx="6" ry="6"/></g>'
+  '<circle cx="16" cy="16.5" r="13.4" fill="var(--ink)"/>'
+  '<path d="M16 16.1C15.1 14 13.7 13 11.8 13C9.4 13 7.6 14.4 7.4 17C7.2 20 8 22.6 9.8 24.6C11.4 26.4 13.6 27.2 16 27.2C18.4 27.2 20.6 26.4 22.2 24.6C24 22.6 24.8 20 24.6 17C24.4 14.4 22.6 13 20.2 13C18.3 13 16.9 14 16 16.1Z" fill="var(--paper)"/>'
+  '<g class="ey" fill="var(--ink)"><circle cx="11.8" cy="18.3" r="1.6"/><circle cx="20.2" cy="18.3" r="1.6"/></g>'
+  '<g class="bl" fill="none" stroke="var(--ink)" stroke-width="1" stroke-linecap="round">'
+  '<path d="M8.2 20.8l1.7 1.7M10.5 20.4l1.7 1.7M20 20.8l1.7 1.7M22.3 20.4l1.7 1.7"/></g>'
+  '<path d="M12.8 21.8C12.8 24.4 15.6 24.4 16 22.6C16.4 24.4 19.2 24.4 19.2 21.8" fill="none" stroke="var(--ink)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>'
+  '</svg></span>')
+
 def head(title, desc, a, lang):
     return f"""<!doctype html>
 <html lang="{lang}">
@@ -27,12 +38,28 @@ def head(title, desc, a, lang):
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{desc}">
 <link rel="icon" href="{a}assets/img/favicon.svg?v=monkey6" type="image/svg+xml">
+<link rel="preload" href="{a}assets/fonts/PretendardVariable.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{a}assets/css/style.css?v={V('assets/css/style.css')}">
 </head>
 <body>
+<div id="ld" aria-hidden="true"><svg viewBox="-9 -16 56 52" xmlns="http://www.w3.org/2000/svg">
+<g fill="none" stroke="var(--ink)" stroke-width="2.2">
+<circle class="d" cx="27.5" cy="2.4" r="1.7" fill="var(--ink)" stroke="none"/>
+<circle class="d d2" cx="32.6" cy="-3.4" r="2.4" fill="var(--paper)"/>
+<ellipse class="d d3" cx="38" cy="-9.6" rx="5.8" ry="4.2" fill="var(--paper)"/>
+</g>
+<g fill="var(--paper)" stroke="var(--ink)" stroke-width="2.4">
+<ellipse cx="1.6" cy="17.6" rx="6" ry="6"/><ellipse cx="30.4" cy="17.6" rx="6" ry="6"/>
+</g>
+<circle cx="16" cy="16.5" r="13.4" fill="var(--ink)"/>
+<path d="M16 16.1C15.1 14 13.7 13 11.8 13C9.4 13 7.6 14.4 7.4 17C7.2 20 8 22.6 9.8 24.6C11.4 26.4 13.6 27.2 16 27.2C18.4 27.2 20.6 26.4 22.2 24.6C24 22.6 24.8 20 24.6 17C24.4 14.4 22.6 13 20.2 13C18.3 13 16.9 14 16 16.1Z" fill="var(--paper)"/>
+<g fill="none" stroke="var(--ink)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+<path d="M10.4 18.4H13.2M18.8 18.4H21.6"/><path d="M12.8 21.8C12.8 24.4 15.6 24.4 16 22.6C16.4 24.4 19.2 24.4 19.2 21.8"/>
+</g></svg></div>
+<script>document.fonts&&document.fonts.ready.then(function(){{var e=document.getElementById('ld');e&&e.remove()}})</script>
 """
 
 def shell(pre, a, main, active, lang, rel):
@@ -50,11 +77,11 @@ def shell(pre, a, main, active, lang, rel):
     icons = (f'<a href="https://github.com/leebomin" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub">{ICON["gh"]}</a>'
              f'<a href="https://velog.io/@leebomin" target="_blank" rel="noopener" aria-label="velog" title="velog">{ICON["velog"]}</a>'
              f'<a href="mailto:ibomin88@gmail.com" aria-label="Email" title="ibomin88@gmail.com">{ICON["mail"]}</a>')
-    return f"""<header class="topbar"><a class="nm" href="{pre}index.html">{name}</a><nav>{navs}</nav>{langs}</header>
+    return f"""<header class="topbar"><a class="nm" href="{pre}index.html">{name}{MONKEY}</a><nav>{navs}</nav>{langs}</header>
 <div class="shell">
 <aside class="side">
   <div>
-    <a class="name" href="{pre}index.html">{name}<small>{sub}</small></a>
+    <a class="name" href="{pre}index.html">{name}{MONKEY}<small>{sub}</small></a>
     <div class="photo" data-src="{a}assets/img/portrait.png" aria-label="{alt}"></div>
     <nav>{navs}</nav>
   </div>

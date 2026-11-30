@@ -158,3 +158,18 @@
     el.innerHTML = window.PF.cells(+n, i => i < +k ? (cls || 'f') : '', +cols);
   });
 })();
+
+(() => {
+  // 원숭이 눈이 커서 쪽을 본다
+  const eyes = [...document.querySelectorAll('.mk .ey')];
+  if (!eyes.length || !matchMedia('(hover:hover)').matches) return;
+  addEventListener('mousemove', e => {
+    for (const g of eyes) {
+      const r = g.ownerSVGElement.getBoundingClientRect();
+      if (!r.width) continue;
+      const dx = e.clientX - (r.left + r.width / 2), dy = e.clientY - (r.top + r.height / 2);
+      const d = Math.hypot(dx, dy) || 1, k = Math.min(d / 200, 1) * 1.5;
+      g.style.transform = `translate(${(dx / d * k).toFixed(2)}px,${(dy / d * k).toFixed(2)}px)`;
+    }
+  }, { passive: true });
+})();
