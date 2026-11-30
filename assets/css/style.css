@@ -326,7 +326,7 @@ figcaption{margin-top:9px;font-size:13px;color:var(--mute);line-height:1.65}
 @media (prefers-reduced-motion:reduce){#ld .d{animation:none}}
 
 /* 인사말 옆 원숭이. 눈은 커서를 따라가고, 올리면 눈을 감고 볼에 사선이 뜬다 */
-.mk{display:inline-block;width:62px;margin-left:12px;vertical-align:-9px}
+.mk{display:inline-block;width:2em;margin-left:.34em;vertical-align:-.38em}
 .mk svg{display:block;width:100%;height:auto;overflow:visible}
 .mk .ey{opacity:0;transition:transform .12s ease-out,opacity .6s ease .22s}
 .mk .cl{opacity:1;transition:opacity .6s ease .22s}
