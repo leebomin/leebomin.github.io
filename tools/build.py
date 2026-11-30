@@ -24,7 +24,7 @@ MONKEY = ('<span class="mk" aria-hidden="true"><svg viewBox="-5.4 2.2 42.8 28.6"
   '<g class="ey" fill="var(--ink)"><circle cx="11.7" cy="18.2" r="2.1"/><circle cx="20.3" cy="18.2" r="2.1"/></g>'
   '<path class="cl" d="M10.4 18.4H13.2M18.8 18.4H21.6" fill="none" stroke="var(--ink)" stroke-width="1.9" stroke-linecap="round"/>'
   '<g class="bl" fill="none" stroke="#E8556B" stroke-width="1.3" stroke-linecap="round">'
-  '<path d="M8.2 20.8l1.7 1.7M10.5 20.4l1.7 1.7M20 20.8l1.7 1.7M22.3 20.4l1.7 1.7"/></g>'
+  '<path d="M8 22l1.9 1.9M10.5 21.6l1.9 1.9M19.6 22l1.9 1.9M22.1 21.6l1.9 1.9"/></g>'
   '<path d="M12.8 21.8C12.8 24.4 15.6 24.4 16 22.6C16.4 24.4 19.2 24.4 19.2 21.8" fill="none" stroke="var(--ink)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>'
   '</svg></span>')
 
