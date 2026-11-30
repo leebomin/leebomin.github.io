@@ -23,8 +23,8 @@ MONKEY = ('<span class="mk" aria-hidden="true"><svg viewBox="-5.4 2.2 42.8 28.6"
   '<path d="M16 16.1C15.1 14 13.7 13 11.8 13C9.4 13 7.6 14.4 7.4 17C7.2 20 8 22.6 9.8 24.6C11.4 26.4 13.6 27.2 16 27.2C18.4 27.2 20.6 26.4 22.2 24.6C24 22.6 24.8 20 24.6 17C24.4 14.4 22.6 13 20.2 13C18.3 13 16.9 14 16 16.1Z" fill="var(--paper)"/>'
   '<g class="ey" fill="var(--ink)"><circle cx="11.7" cy="18.2" r="2.1"/><circle cx="20.3" cy="18.2" r="2.1"/></g>'
   '<path class="cl" d="M10.4 18.4H13.2M18.8 18.4H21.6" fill="none" stroke="var(--ink)" stroke-width="1.9" stroke-linecap="round"/>'
-  '<g class="bl" fill="none" stroke="#E8556B" stroke-width="1.3" stroke-linecap="round">'
-  '<path d="M8 22l1.9 1.9M10.5 21.6l1.9 1.9M19.6 22l1.9 1.9M22.1 21.6l1.9 1.9"/></g>'
+  '<g class="bl" fill="none" stroke="#E8556B" stroke-width="1.1" stroke-linecap="round">'
+  '<path d="M8.3 20.8l.85 .85M9.5 20.8l.85 .85M10.7 20.8l.85 .85M23.7 20.8l-.85 .85M22.5 20.8l-.85 .85M21.3 20.8l-.85 .85"/></g>'
   '<path d="M12.8 21.8C12.8 24.4 15.6 24.4 16 22.6C16.4 24.4 19.2 24.4 19.2 21.8" fill="none" stroke="var(--ink)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>'
   '</svg></span>')
 
