@@ -24,9 +24,9 @@ def thumb_ba(n, a, b, cols, label, value):
 
 DEMO_P03 = 'https://leebomin.github.io/pill-finder/demo'
 
-def pitem(code, meta, title, ko, line, href, th, gh=None, demo=None):
+def pitem(code, meta, title, ko, line, href, th, gh=None, demo=None, lead=False):
     tags = (stag('Demo', demo) if demo else '') + (stag('GitHub', f'https://github.com/{gh}', '{GH}') if gh else '')
-    return f'''<article class="pitem rv">
+    return f'''<article class="pitem rv{' lead' if lead else ''}">
   <a class="cover" href="{href}" aria-label="{title} {ko}"></a>
   {th}
   <div class="pinfo">
@@ -40,10 +40,10 @@ def pitem(code, meta, title, ko, line, href, th, gh=None, demo=None):
 _P = ([
   pitem('P01', "TOBIG'S 멀티모달/CV 팀, 2026", 'Deepfake Detection', '멀티모달 딥페이크 탐지 모듈',
         '진짜와 가짜의 파일 형식이 달라서, 모델이 합성 흔적 대신 저장 형식을 보고 있었습니다. 그 단서를 지우고 후보 12종을 같은 기준으로 다시 비교했습니다. 처음 보는 데이터에서 AUC는 이미지 <b>0.907</b>, 얼굴 0.858, 음성 0.988입니다.',
-        'works/p01.html', thumb_bars([('이미지', .907), ('얼굴', .858), ('음성', .988)], '처음 보는 데이터 AUC', '0.907')),
+        'works/p01.html', thumb_bars([('이미지', .907), ('얼굴', .858), ('음성', .988)], '처음 보는 데이터 AUC', '0.907'), lead=True),
   pitem('P02', '미래내일 일경험 × 제주항공, 2026, 동상', 'Predictive Maintenance', '항공 엔진 정비 시점 결정',
         '단거리 데이터에 가중치를 주자 성능이 15~20% 좋아졌습니다. 팀원들 결과와 너무 달라 평가 과정을 처음부터 다시 짚었더니, 전처리가 평가 데이터까지 보고 학습하고 있었습니다. 고치자 개선 효과는 사라졌고, 최종 모델은 시뮬레이션 정비 전 고장 확률을 <b>19.6%에서 11.9%</b>로 낮췄습니다.',
-        'works/p02.html', thumb_ba(100, 20, 12, 10, '정비 전 고장', '19.6% → 11.9%'), gh='leebomin/jejuairline'),
+        'works/p02.html', thumb_ba(100, 20, 12, 10, '정비 전 고장', '19.6% → 11.9%'), gh='leebomin/jejuairline', lead=True),
   pitem('P03', '네이버클라우드 에이전틱 AI 과정, 2026', 'Pill Finder', '공식 문서 근거 LLM 웹앱',
         '규칙을 고칠 때마다 직접 만든 질문으로 확인하면 착시가 생깁니다. 규칙을 보지 않은 질문 40개를 먼저 고정해두고 쟀고, 응급 질문 감지가 <b>3/20에서 20/20</b>이 됐습니다(데모).',
         'works/p03.html', thumb_ba(20, 3, 20, 10, '응급 질문 감지', '3/20 → 20/20'), gh='leebomin/pill-finder', demo=DEMO_P03),

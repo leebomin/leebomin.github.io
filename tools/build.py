@@ -29,7 +29,6 @@ def head(title, desc, a, lang):
 <link rel="icon" href="{a}assets/img/favicon.svg?v=monkey6" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.css">
 <link href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{a}assets/css/style.css?v={V('assets/css/style.css')}">
 </head>
@@ -64,7 +63,6 @@ def shell(pre, a, main, active, lang, rel):
 <main class="main">
 {main}
 </main>
-<aside class="rail" aria-hidden="true"><div class="trail" data-words="AUC|CLIP|conformal|A/B test|SRM|MDE|RAG|MCP|SQL|JOIN|PCA|regression|bootstrap|1D-CNN|leakage|eval set|OOD|p-value|VIF|Cook’s D|delta method|wav2vec2"></div></aside>
 </div>
 """
 

@@ -1,3 +1,5 @@
+@font-face{font-family:"Pretendard Variable";font-weight:45 920;font-style:normal;font-display:swap;
+  src:url("../fonts/PretendardVariable.woff2") format("woff2-variations")}
 /* ───────── tokens ───────── */
 :root{
   --paper:#FFFFFF;
@@ -36,7 +38,7 @@ img{display:block;max-width:100%}
 b,strong{font-weight:700;color:var(--ink)}
 .hl{color:var(--accent);font-weight:800}
 ::selection{background:var(--ink);color:var(--paper)}
-.label{font-family:var(--mono);font-size:11.5px;font-weight:400;letter-spacing:.04em;text-transform:uppercase;color:var(--mute)}
+.label{font-family:var(--sans);font-size:11.5px;font-weight:400;letter-spacing:.04em;text-transform:uppercase;color:var(--mute)}
 .muted{color:var(--mute)}
 
 /* ───────── shell: fixed sidebar + reading column ───────── */
@@ -65,7 +67,7 @@ b,strong{font-weight:700;color:var(--ink)}
 
 .main{flex:1;min-width:0;padding:64px 40px 120px 24px;max-width:calc(var(--col) + 64px)}
 .sec{padding-top:40px;scroll-margin-top:12px}
-.sec-t{font-family:var(--mono);font-weight:500;font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;margin-bottom:16px}
+.sec-t{font-family:var(--sans);font-weight:500;font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;margin-bottom:16px}
 
 /* ───────── intro ───────── */
 .headline{font-family:var(--sans);font-size:23px;font-weight:500;line-height:1.32;letter-spacing:-.02em;max-width:660px}
@@ -134,7 +136,7 @@ mark{background:linear-gradient(transparent 60%,var(--mark) 60%);color:var(--ink
 .meta dd{font-size:13px;color:var(--ink-2);line-height:1.6}
 .award{display:inline-block;margin-top:14px;font-size:13px;font-weight:700;border:1px solid var(--ink);padding:2px 10px}
 .body{margin-top:30px}
-.body h2{font-family:var(--mono);font-size:12px;font-weight:500;letter-spacing:.04em;text-transform:uppercase;margin:56px 0 14px;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+.body h2{font-family:var(--sans);font-size:12px;font-weight:500;letter-spacing:.04em;text-transform:uppercase;margin:56px 0 14px;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
 .body h2 .ko{font-family:var(--body);font-size:13.5px;letter-spacing:-.01em;text-transform:none;color:var(--mute);font-weight:600}
 .body h3{font-size:14.5px;font-weight:800;margin:26px 0 6px;color:var(--ink)}
 .body p{color:var(--ink-2);line-height:1.9}
@@ -305,3 +307,10 @@ figcaption{margin-top:9px;font-size:13px;color:var(--mute);line-height:1.65}
 .tag{border:0;padding:0 14px;border-right:1px solid var(--line-2)}
 .tag:first-child{padding-left:0}
 .tag:last-child{border-right:0;padding-right:0}
+
+/* 대표 프로젝트 두 장은 크게 */
+.pitem.lead{grid-template-columns:300px 1fr;gap:26px;padding:30px 16px}
+.pitem.lead .pinfo h3{font-size:18px}
+.pitem.lead .pinfo h3 .ko{font-size:15px}
+.pitem.lead .pinfo p{font-size:14.5px}
+@media(max-width:760px){.pitem.lead{grid-template-columns:1fr;gap:12px;padding:22px 16px}}

@@ -4,10 +4,10 @@ from content import DEMO_P03, stag, thumb, thumb_bars, thumb_ba, pitem, top, fig
 _P = ([
   pitem('P01', "TOBIG'S Multimodal/CV team, 2026", 'Deepfake Detection', 'Multimodal deepfake detection module',
         'AUC on unseen data: image <b>0.907</b>, face 0.858, voice 0.988. Removed a fake cue left in the file format first, then compared 12 candidates.',
-        'works/p01.html', thumb_bars([('image', .907), ('face', .858), ('voice', .988)], 'AUC on unseen data', '0.907')),
+        'works/p01.html', thumb_bars([('image', .907), ('face', .858), ('voice', .988)], 'AUC on unseen data', '0.907'), lead=True),
   pitem('P02', 'Future Work Experience × Jeju Air, 2026, Bronze', 'Predictive Maintenance', 'When to service an aircraft engine',
         'Simulated probability of failure before service <b>19.6% → 11.9%</b>. A 15–20% gain seen in a single run turned out to be data leakage in the preprocessing; once it was fitted inside the folds, the gain disappeared.',
-        'works/p02.html', thumb_ba(100, 20, 12, 10, 'Failure before service', '19.6% → 11.9%'), gh='leebomin/jejuairline'),
+        'works/p02.html', thumb_ba(100, 20, 12, 10, 'Failure before service', '19.6% → 11.9%'), gh='leebomin/jejuairline', lead=True),
   pitem('P03', 'NAVER Cloud Agentic AI course, 2026', 'Pill Finder', 'LLM web app grounded in official documents',
         'Emergency detection <b>3/20 → 20/20</b> (demo). Decided first what the model should not do, then evaluated on 40 questions written without seeing the rules.',
         'works/p03.html', thumb_ba(20, 3, 20, 10, 'Emergency questions caught', '3/20 → 20/20'), gh='leebomin/pill-finder', demo=DEMO_P03),
