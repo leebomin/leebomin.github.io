@@ -17,9 +17,9 @@
   --chip:#EBEBEB;
   --chip-2:#D9D9D9;
   color-scheme:light dark;
-  --sans:"Inter Tight","Gothic A1",system-ui,sans-serif;
-  --body:"Gothic A1","Inter Tight",system-ui,sans-serif;
-  --mono:"IBM Plex Mono","Gothic A1",ui-monospace,monospace;
+  --sans:"Pretendard Variable",Pretendard,"Inter Tight",system-ui,sans-serif;
+  --body:"Pretendard Variable",Pretendard,"Gothic A1",system-ui,sans-serif;
+  --mono:"IBM Plex Mono",Pretendard,ui-monospace,monospace;
   --side:300px;
   --col:760px;
 }
