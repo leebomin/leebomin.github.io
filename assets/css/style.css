@@ -313,7 +313,7 @@ figcaption{margin-top:9px;font-size:13px;color:var(--mute);line-height:1.65}
 .pitem.lead .pinfo h3{font-size:18px}
 .pitem.lead .pinfo h3 .ko{font-size:15px}
 .pitem.lead .pinfo p{font-size:14.5px}
-@media(max-width:760px){.pitem.lead{grid-template-columns:1fr;gap:12px;padding:22px 16px}}
+@media(max-width:760px){.pitem.lead{grid-template-columns:1fr;gap:12px;padding:22px 16px}.pitem.lead .thumb{aspect-ratio:auto}}
 
 /* 글꼴이 0.5초 안에 오지 않을 때만 보이는 로딩 표시. 글꼴이 준비되면 스크립트가 지운다 */
 #ld{position:fixed;inset:0;z-index:99;display:grid;place-items:center;background:var(--paper);pointer-events:none;opacity:0;animation:ld-in 4s linear forwards}

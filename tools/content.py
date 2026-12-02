@@ -111,7 +111,7 @@ PROJECTS_PAGE = dict(title='Projects · 이보민', desc='이보민의 프로젝
 ''')
 
 CV_PAGE = dict(title='CV · 이보민', desc='이보민의 경력 · 학력 · 기술 · 자격.', body=f'''
-<div class="rv" style="display:flex;align-items:baseline;gap:28px;margin:0 0 32px"><h1 class="pg-t" style="margin:0">CV</h1><span class="more" style="margin:0"><a href="assets/resume.pdf" target="_blank" rel="noopener">이력서와 경력기술서 PDF {'{AR}'}</a></span></div>
+<div class="rv" style="display:flex;align-items:baseline;gap:28px;margin:0 0 32px"><h1 class="pg-t" style="margin:0">CV</h1><span class="more" style="margin:0"><a href="assets/resume.pdf" target="_blank" rel="noopener">이력서 & 경력기술서 {'{AR}'}</a></span></div>
 <section class="sec" id="experience" style="padding-top:0">
   <h2 class="sec-t">Experience</h2>
   <ul class="rows rv">
