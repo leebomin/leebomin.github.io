@@ -169,7 +169,7 @@
       const g = m.querySelector('.ey'), r = m.getBoundingClientRect();
       if (!g || !r.width) continue;
       const dx = e.clientX - (r.left + r.width / 2), dy = e.clientY - (r.top + r.height / 2);
-      const d = Math.hypot(dx, dy) || 1, k = Math.min(d / 200, 1) * 1.9;
+      const d = Math.hypot(dx, dy) || 1, k = Math.min(d / 200, 1) * 0.9;
       g.style.transform = `translate(${(dx / d * k).toFixed(2)}px,${(dy / d * k).toFixed(2)}px)`;
     }
   }, { passive: true });
