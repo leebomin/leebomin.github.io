@@ -73,7 +73,7 @@ CV_PAGE = dict(title='CV · Bomin Lee', desc='Experience, education, skills and 
 <section class="sec" id="skills">
   <h2 class="sec-t">Skills &amp; Credentials</h2>
   <div class="skills rv">
-    <div><b>28,935 real flights · 34 engines</b><span>Engine-level cross-validation for maintenance timing</span></div>
+    <div><b>20,207 real flights · 34 engines</b><span>Engine-level cross-validation for maintenance timing</span></div>
     <div><b>Accommodation app experiment logs</b><span>Decision rule fixed before estimating the effect</span></div>
     <div><b>40 speech balloons · official drug documents</b><span>Agreement between LLM judgments and human ratings</span></div>
   </div>
@@ -165,7 +165,7 @@ PAGES['p02.html'] = dict(title='Predictive Maintenance', desc='Probabilistic rem
   award='Aero AI Track competition · Bronze · 2026.07') + f'''
 <p class="scope rv"><span class="label">Scope</span>A PoC, not a production deployment. N-CMAPSS is NASA simulation data, and the 34-engine policy simulation is too small to be more than a reference.</p>
 <div class="body">
-<p class="rv">Servicing too late causes faults; servicing too often costs money. I built a PoC that predicts an engine’s remaining useful life as a <b>probability distribution</b> rather than a single number, and uses that asymmetry to set the <b>maintenance time</b>. Data: 34 engines from N-CMAPSS (a NASA simulation) and 28,935 real flights from NGAFID.</p>
+<p class="rv">Servicing too late causes faults; servicing too often costs money. I built a PoC that predicts an engine’s remaining useful life as a <b>probability distribution</b> rather than a single number, and uses that asymmetry to set the <b>maintenance time</b>. Data: 34 engines from N-CMAPSS (a NASA simulation) and 20,207 real flights from NGAFID.</p>
 {fig([('Probability of failure before service', 'One cell = 1%', '<div class="waffles"><div><div data-cells="100,0,10,"></div><p class="w-l">Previous policy</p><p class="w-v dim">19.6%</p></div><div><div data-cells="100,0,10,"></div><p class="w-l">After calibration</p><p class="w-v">11.9%</p></div><p class="w-txt fig-note">Out of 100 maintenance decisions, failures before service fell from about 20 to 12.</p></div>')])}
 
 {h2('What I did', '')}
@@ -190,7 +190,7 @@ PAGES['p02.html'] = dict(title='Predictive Maintenance', desc='Probabilistic rem
 {take('The better the number, the sooner to check its source')}
 
 {h2('Data &amp; Experiment', 'Interval calibration · maintenance decision')}
-{dl([('Data', 'N-CMAPSS 34 engines (NASA simulation) · NGAFID 28,935 real flights (diagnosis)'), ('Preproc', 'Scaler and feature selection fit only inside CV folds'), ('Unit', 'Engine-level CV · no engine in both train and test'), ('Decision', 'Maintenance time reflecting late (fault) vs early (cost) asymmetry')])}
+{dl([('Data', 'N-CMAPSS 34 engines (NASA simulation) · NGAFID 20,207 real flights (diagnosis)'), ('Preproc', 'Scaler and feature selection fit only inside CV folds'), ('Unit', 'Engine-level CV · no engine in both train and test'), ('Decision', 'Maintenance time reflecting late (fault) vs early (cost) asymmetry')])}
 {table(['Metric', 'Baseline', 'Final', 'How'], [
   ['Failure before service (simulated)', '19.6%', '11.9%', 'Timing from calibrated distribution'],
   ['90% interval coverage', '—', '0.902', '1D-CNN ensemble + conformal'],

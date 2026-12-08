@@ -128,7 +128,7 @@ CV_PAGE = dict(title='CV · 이보민', desc='이보민의 경력 · 학력 · �
 <section class="sec" id="skills">
   <h2 class="sec-t">Skills &amp; Credentials</h2>
   <div class="skills rv">
-    <div><b>실비행 28,935편 · 엔진 34대</b><span>엔진 단위 교차검증으로 정비 시점 결정</span></div>
+    <div><b>실비행 20,207편 · 엔진 34대</b><span>엔진 단위 교차검증으로 정비 시점 결정</span></div>
     <div><b>숙박 앱 전환 실험 로그</b><span>판정 규칙을 먼저 고정하고 효과 추정</span></div>
     <div><b>말풍선 40개 · 공식 의약품 문서</b><span>LLM 판정과 사람 평가의 일치도 측정</span></div>
   </div>
@@ -253,7 +253,7 @@ PAGES['p02.html'] = dict(title='Predictive Maintenance', desc='엔진 잔여수�
   award='에어로AI트랙 경진대회 동상 · 2026.07') + f'''
 <p class="scope rv"><span class="label">Scope</span>운영 배포가 아닌 PoC입니다. N-CMAPSS는 NASA 시뮬레이션 데이터이고, 엔진 34대 정책 시뮬레이션은 표본이 작아 참고치로만 봅니다.</p>
 <div class="body">
-<p class="rv">정비가 늦으면 결함이 생기고, 너무 잦으면 비용이 듭니다. 엔진 잔여수명을 숫자 하나가 아니라 <b>확률분포</b>로 예측하고, 이 비대칭을 반영해 <b>정비 시점</b>을 정하는 PoC를 만들었습니다. 데이터는 NASA 시뮬레이션인 N-CMAPSS 엔진 34대와 NGAFID 실비행 28,935편입니다.</p>
+<p class="rv">정비가 늦으면 결함이 생기고, 너무 잦으면 비용이 듭니다. 엔진 잔여수명을 숫자 하나가 아니라 <b>확률분포</b>로 예측하고, 이 비대칭을 반영해 <b>정비 시점</b>을 정하는 PoC를 만들었습니다. 데이터는 NASA 시뮬레이션인 N-CMAPSS 엔진 34대와 NGAFID 실비행 20,207편입니다.</p>
 {fig([('정비 전 고장', '칸 하나 = 1%', '<div class="waffles"><div><div data-cells="100,0,10,"></div><p class="w-l">기존 정책</p><p class="w-v dim">19.6%</p></div><div><div data-cells="100,0,10,"></div><p class="w-l">확률 보정 후</p><p class="w-v">11.9%</p></div><p class="w-txt fig-note">100번 정비 결정 중 정비하기 전에 고장 나는 경우가 약 20번에서 12번으로 줄었습니다.</p></div>')])}
 
 {h2('What I did', '한 일')}
@@ -278,7 +278,7 @@ PAGES['p02.html'] = dict(title='Predictive Maintenance', desc='엔진 잔여수�
 {take('좋은 수치일수록 출처부터')}
 
 {h2('Data &amp; Experiment', '예측 구간 보정 · 정비 결정')}
-{dl([('Data', 'N-CMAPSS 엔진 34대 (NASA 시뮬레이션) · NGAFID 실비행 28,935편 (진단)'), ('Preproc', '스케일러 · 변수선택을 교차검증 폴드 안에서만 fit'), ('Unit', '엔진 단위 교차검증 · 같은 엔진이 학습 · 평가에 섞이지 않게'), ('Decision', '늦은 정비(결함)와 잦은 정비(비용)의 비대칭을 반영한 정비 시점')])}
+{dl([('Data', 'N-CMAPSS 엔진 34대 (NASA 시뮬레이션) · NGAFID 실비행 20,207편 (진단)'), ('Preproc', '스케일러 · 변수선택을 교차검증 폴드 안에서만 fit'), ('Unit', '엔진 단위 교차검증 · 같은 엔진이 학습 · 평가에 섞이지 않게'), ('Decision', '늦은 정비(결함)와 잦은 정비(비용)의 비대칭을 반영한 정비 시점')])}
 {table(['Metric', 'Baseline', 'Final', 'How'], [
   ['정비 전 고장 확률(시뮬레이션)', '19.6%', '11.9%', '보정된 분포로 정비 시점 결정'],
   ['90% 구간 커버리지', '—', '0.902', '1D-CNN 앙상블 + conformal'],
