@@ -26,6 +26,9 @@ _P = ([
   pitem('P08', 'Regression Analysis I · solo · 2024', 'Influence', 'Regression diagnostics for vacant-house rates',
         'Reported how much the fit moves when 12 influential points are removed, as a measure of instability.',
         'works/more.html#p08', thumb((261, 12, 29, 'f'), 'Influential points · 261 districts', '12')),
+  pitem('P09', 'Solo experiment, 2026', 'Judge Agreement', 'Checking LLM judges on manga translation and typesetting',
+        'Measured whether LLM scores can stand in for human ones. On typesetting, the Opus judge went from ρ <b>0.35 to 0.73</b> after seeing 8 human-rated examples.',
+        'works/p09.html', thumb_bars([('Sonnet', .65), ('Opus', .35), ('+8 ex.', .73)], 'Typesetting judge ρ', '0.73'), gh='leebomin/webtoon-mt-judge'),
 ])
 PROJECTS = ''.join(_P)
 MAIN4 = ''.join(_P[:4])
@@ -99,7 +102,7 @@ CV_PAGE = dict(title='CV · Bomin Lee', desc='Experience, education, skills and 
 PAGES = {}
 
 PAGES['p01.html'] = dict(title='Deepfake Detection', desc='Multimodal deepfake detection module · models chosen by performance on unseen data',
- prev=('more.html#p08', 'P08 Influence'), next=('p02.html', 'P02 Predictive Maintenance'),
+ prev=('p09.html', 'P09 Judge Agreement'), next=('p02.html', 'P02 Predictive Maintenance'),
  body=top('P01', 'Main', 'Deepfake Detection', 'Multimodal deepfake detection module', [],
   [('Period', '2026.07–11'), ('Team', "TOBIG'S Multimodal/CV team · 4"), ('Role', 'Owned the detection models · comparison · selection · inference API'), ('Model', 'Image CLIP-L/14 · Face CLIP + Xception · Voice wav2vec2 XLS-R')]) + f'''
 <div class="body">
@@ -303,7 +306,7 @@ def short(code, id_, title, sub, meta, figs, found, limit, gh=None):
 </section>'''
 
 PAGES['more.html'] = dict(title='P05–08', desc='Olist SQL · university decline · local extinction index · vacant-house regression diagnostics',
- prev=('p04.html', 'P04 A/B Testing'), next=('p01.html', 'P01 Deepfake Detection'),
+ prev=('p04.html', 'P04 A/B Testing'), next=('p09.html', 'P09 Judge Agreement'),
  body='''<div class="crumb label rv"><a href="../projects.html">Projects</a><span>/</span><span>P05–08 · Short</span></div>
 <h1 class="ptitle rv">Short projects</h1>''' +
  short('P05', 'p05', 'Join Fan-out', 'Olist e-commerce SQL analysis', "TOBIG'S SQL assignment · MySQL 8.0",
@@ -330,3 +333,22 @@ mount(document.getElementById('f-gs'), F.dotrows({min:0,max:70,ticks:[0,10,20,30
 mount(document.getElementById('f-scree'), F.scree({ev:[5.28,1.22,.67,.49,.47,.38,.27,.17,.02],k:4,cum:'85.3%'}));
 mount(document.getElementById('f-r2'), F.hbars({min:0,max:.8,ticks:[0,.2,.4,.6,.8],noteW:110,labelW:80,rows:[{k:'All',v:.587,vt:'0.587'},{k:'Without 12',v:.633,vt:'0.633',c:'#BABABA',note:'12 removed'}]}));
 ''')
+
+PAGES['p09.html'] = dict(title='Judge Agreement', desc='Checking LLM judges on manga translation and typesetting',
+ prev=('more.html', 'P05–08'), next=('p01.html', 'P01 Deepfake Detection'),
+ body=top('P09', 'Experiment', 'Judge Agreement', 'Checking LLM judges on manga translation and typesetting',
+  [stag('GitHub', 'https://github.com/leebomin/webtoon-mt-judge', '{GH}')],
+  [('Period', '2026.11–12'), ('Team', 'Solo'), ('Role', 'Experiment design · blind rating · analysis'), ('Model', 'Claude Sonnet · Opus · Haiku · Gemini')]) + f'''
+<p class="scope rv"><span class="label">Scope</span>A small experiment: one rater (me) and 40 speech bubbles. Translations and Claude judgments were run in Claude agent sessions. Data: OpenMantra (CC BY-NC 4.0).</p>
+<div class="body">
+<p class="rv">When LLMs and VLMs grade manga translation (Japanese to Korean) and typesetting, <b>how closely do they agree with a person</b>? The design and success criteria were written down before seeing results, and ratings were done blind.</p>
+{h2('Translation judges', '')}
+<p class="rv">Translation judges agreed only weakly with the human ratings (Spearman ρ 0.30–0.36; my own re-rating reached 0.69). Splitting the score or adding examples did not meet the preset criteria.</p>
+{h2('Typesetting judges', '')}
+<p class="rv">Typesetting was different. With 8 human-rated examples, Opus cleared the criterion while Sonnet got worse, so calibration has to be checked per judge.</p>
+{table(['Judge', 'Setup', 'Spearman ρ'], [
+  ['Sonnet', 'baseline', '0.62'], ['Sonnet', '8 examples', '0.55'],
+  ['Opus', 'baseline', '0.35'], ['Opus', '8 examples', '0.73']], (2,))}
+<p class="rv">Values are on the 32 bubbles not used as examples. On all 40, the baseline Sonnet judge scored 0.65.</p>
+{take('Check an LLM judge against people before using it')}
+</div>''', script=' ')

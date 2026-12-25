@@ -62,6 +62,9 @@ _P = ([
   pitem('P08', '회귀분석1, 개인 과제, 2024', 'Influence', '빈집 비율 회귀 진단',
         '영향점 12곳을 빼면 결과가 얼마나 흔들리는지 함께 적었습니다.',
         'works/more.html#p08', thumb((261, 12, 29, 'f'), '영향점 · 시군구 261', '12')),
+  pitem('P09', '개인 실험, 2026', 'Judge Agreement', '만화 번역 · 식자의 LLM 판정 검증',
+        'LLM이 매긴 점수를 사람 대신 써도 되는지 쟀습니다. 식자 평가에서 Opus 판정은 사람 평가 8개를 예시로 주자 ρ가 <b>0.35에서 0.73</b>으로 올랐습니다.',
+        'works/p09.html', thumb_bars([('Sonnet', .65), ('Opus', .35), ('예시 8', .73)], '식자 판정 ρ', '0.73'), gh='leebomin/webtoon-mt-judge'),
 ])
 PROJECTS = ''.join(_P)
 MAIN4 = ''.join(_P[:4])
@@ -188,7 +191,7 @@ def dl(rows):
 PAGES = {}
 
 PAGES['p01.html'] = dict(title='Deepfake Detection', desc='멀티모달 딥페이크 탐지 모듈 · 처음 보는 데이터에서의 성능으로 모델 선정',
- prev=('more.html#p08', 'P08 Influence'), next=('p02.html', 'P02 Predictive Maintenance'),
+ prev=('p09.html', 'P09 Judge Agreement'), next=('p02.html', 'P02 Predictive Maintenance'),
  body=top('P01', 'Main', 'Deepfake Detection', '멀티모달 딥페이크 탐지 모듈', [],
   [('Period', '2026.07–11'), ('Team', "TOBIG'S 멀티모달/CV 팀 · 4명"), ('Role', '딥페이크 탐지 모델 전담 · 비교 · 선정 · 추론 API'), ('Model', '이미지 CLIP-L/14 · 얼굴 CLIP + Xception · 음성 wav2vec2 XLS-R')]) + f'''
 <div class="body">
@@ -392,7 +395,7 @@ def short(code, id_, title, ko, meta, figs, found, limit, gh=None):
 </section>'''
 
 PAGES['more.html'] = dict(title='P05–08', desc='Olist SQL · 대학 쇠퇴 · 지방소멸위험 다변량 · 빈집 회귀 진단',
- prev=('p04.html', 'P04 A/B Testing'), next=('p01.html', 'P01 Deepfake Detection'),
+ prev=('p04.html', 'P04 A/B Testing'), next=('p09.html', 'P09 Judge Agreement'),
  body='''<div class="crumb label rv"><a href="../projects.html">Projects</a><span>/</span><span>P05–08 · Short</span></div>
 <h1 class="ptitle rv">Short projects</h1>''' +
  short('P05', 'p05', 'Join Fan-out', 'Olist 이커머스 SQL 분석', "TOBIG'S SQL 과제 · MySQL 8.0",
@@ -419,3 +422,22 @@ mount(document.getElementById('f-gs'), F.dotrows({min:0,max:70,ticks:[0,10,20,30
 mount(document.getElementById('f-scree'), F.scree({ev:[5.28,1.22,.67,.49,.47,.38,.27,.17,.02],k:4,cum:'85.3%'}));
 mount(document.getElementById('f-r2'), F.hbars({min:0,max:.8,ticks:[0,.2,.4,.6,.8],noteW:110,labelW:70,rows:[{k:'포함',v:.587,vt:'0.587'},{k:'제외 시',v:.633,vt:'0.633',c:'#BABABA',note:'12곳 제외'}]}));
 ''')
+
+PAGES['p09.html'] = dict(title='Judge Agreement', desc='만화 번역 · 식자의 LLM 판정 검증',
+ prev=('more.html', 'P05–08'), next=('p01.html', 'P01 Deepfake Detection'),
+ body=top('P09', 'Experiment', 'Judge Agreement', '만화 번역 · 식자의 LLM 판정 검증',
+  [stag('GitHub', 'https://github.com/leebomin/webtoon-mt-judge', '{GH}')],
+  [('Period', '2026.11–12'), ('Team', '개인'), ('Role', '실험 설계 · 블라인드 평가 · 분석'), ('Model', 'Claude Sonnet · Opus · Haiku · Gemini')]) + f'''
+<p class="scope rv"><span class="label">Scope</span>평가자 1명(작성자), 말풍선 40개의 작은 실험입니다. 번역과 Claude 판정은 Claude 에이전트 세션에서 실행했습니다. 데이터는 OpenMantra(CC BY-NC 4.0)입니다.</p>
+<div class="body">
+<p class="rv">만화 번역(일→한)과 식자를 LLM · VLM이 채점할 때, 그 점수가 <b>사람 판단과 얼마나 맞는지</b>를 쟀습니다. 설계와 성공 기준은 결과를 보기 전에 적어 두었고, 평가자는 시스템을 가린 평가표로 점수를 매겼습니다.</p>
+{h2('Translation', '번역 판정')}
+<p class="rv">번역 판정은 사람과 약하게만 맞았습니다(Spearman ρ 0.30–0.36, 평가자 본인 재평가 0.69). 점수를 뜻 · 자연스러움 · 말투로 나누거나 예시를 주는 방법은 미리 정한 기준에 못 미쳤습니다.</p>
+{h2('Typesetting', '식자 판정')}
+<p class="rv">식자 판정은 달랐습니다. 사람 평가 8개를 예시로 주자 Opus는 기준을 넘었고, Sonnet은 오히려 낮아졌습니다. 판정 모델마다 보정이 필요한지 따로 확인해야 했습니다.</p>
+{table(['판정', '점수 방식', 'Spearman ρ'], [
+  ['Sonnet', '기본', '0.62'], ['Sonnet', '예시 8개', '0.55'],
+  ['Opus', '기본', '0.35'], ['Opus', '예시 8개', '0.73']], (2,))}
+<p class="rv">표는 예시로 쓰지 않은 말풍선 32개에서 비교한 값입니다. 40개 전체에서 기본 Sonnet 판정은 0.65였습니다.</p>
+{take('LLM 판정은 쓰기 전에 사람 평가와 맞춰 보기')}
+</div>''', script=' ')
