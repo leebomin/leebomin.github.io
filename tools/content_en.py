@@ -101,7 +101,7 @@ PAGES = {}
 PAGES['p01.html'] = dict(title='Deepfake Detection', desc='Multimodal deepfake detection module · models chosen by performance on unseen data',
  prev=('more.html#p08', 'P08 Influence'), next=('p02.html', 'P02 Predictive Maintenance'),
  body=top('P01', 'Main', 'Deepfake Detection', 'Multimodal deepfake detection module', [],
-  [('Period', '2026.08–11'), ('Team', "TOBIG'S Multimodal/CV team · 4"), ('Role', 'Owned the detection models · comparison · selection · inference API'), ('Model', 'Image CLIP-L/14 · Face CLIP + Xception · Voice wav2vec2 XLS-R')]) + f'''
+  [('Period', '2026.07–11'), ('Team', "TOBIG'S Multimodal/CV team · 4"), ('Role', 'Owned the detection models · comparison · selection · inference API'), ('Model', 'Image CLIP-L/14 · Face CLIP + Xception · Voice wav2vec2 XLS-R')]) + f'''
 <div class="body">
 <p class="rv">For an investment-fraud detection service (a browser extension), I owned the module that decides whether an image, face video or voice is <b>synthetic</b>. We needed a model that holds up on <b>data it has never seen</b>, not one that scores well on its training data, so the AUC on external datasets not used for training was the first criterion.</p>
 {fig([('External AUC', 'Datasets not used for training', '<div id="f-auc"></div>')], 'All three modalities were measured on external data. The dashed line at 0.5 is chance.')}
@@ -162,7 +162,7 @@ PAGES['p02.html'] = dict(title='Predictive Maintenance', desc='Probabilistic rem
  prev=('p01.html', 'P01 Deepfake Detection'), next=('p03.html', 'P03 Pill Finder'),
  body=top('P02', 'Main', 'Predictive Maintenance', 'Probabilistic engine life prediction · maintenance timing',
   [stag('GitHub', 'https://github.com/leebomin/jejuairline', '{GH}')],
-  [('Period', '2026.06–07'), ('Team', 'Future Work Experience · Aerospace Industry-Academia Institute × Jeju Air · 4'), ('Role', 'Team lead · 1D-CNN ensemble · co-built conformal · report'), ('Model', '1D-CNN ensemble + conformal · likelihood-ratio Bayesian fusion')],
+  [('Period', '2026.06–07'), ('Team', 'Future Work Experience · Aerospace Industry-Academia Institute × Jeju Air · 4'), ('Role', 'Team lead · early model exploration and validation · report · supported 1D-CNN ensemble and conformal implementation'), ('Model', '1D-CNN ensemble + conformal · likelihood-ratio Bayesian fusion')],
   award='Aero AI Track competition · Bronze · 2026.07') + f'''
 <p class="scope rv"><span class="label">Scope</span>A PoC, not a production deployment. N-CMAPSS is NASA simulation data, and the 34-engine policy simulation is too small to be more than a reference.</p>
 <div class="body">
@@ -172,8 +172,8 @@ PAGES['p02.html'] = dict(title='Predictive Maintenance', desc='Probabilistic rem
 {h2('What I did', '')}
 <ol class="steps rv">
 <li>Found that a 15–20% gain seen in a single run was <b>data leakage</b>.</li>
-<li>Calibrated the 1D-CNN ensemble’s predictive distribution with conformal prediction; the 90% interval actually covered <b>0.902</b>.</li>
-<li>Timed maintenance with the calibrated probabilities, lowering the simulated probability of failure before service from <span class="hl">19.6% → 11.9%</span>.</li>
+<li>Supported the implementation of the 1D-CNN ensemble and its conformal calibration; the calibrated 90% interval actually covered <b>0.902</b>.</li>
+<li>The team timed maintenance with the calibrated probabilities, lowering the simulated probability of failure before service from <span class="hl">19.6% → 11.9%</span>.</li>
 </ol>
 {fig([('90% prediction interval coverage', '', '<div id="f-cov"></div><p class="fig-note">90.2% of true remaining lives fell inside the predicted “90% interval”.</p>'),
       ('Policy simulation · 34 engines · reference only', 'One cell = one engine', rowfig('Mean-based', '34,34,34,f', '1 / 34').replace('data-cells="34,34,34,f"', 'id="e-a"') + rowfig('Probabilistic', '34,34,34,f', '0 / 34') + '<p class="fig-note">× = engine that failed before service. A one-engine gap, so not used as evidence on its own.</p>')])}

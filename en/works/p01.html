@@ -44,7 +44,7 @@
 <div class="crumb label rv"><a href="../projects.html">Projects</a><span>/</span><span>P01 · Main</span></div>
 <h1 class="ptitle rv">Deepfake Detection</h1><p class="psub rv">Multimodal deepfake detection module</p>
 
-<dl class="meta rv"><div><dt class="label">Period</dt><dd>2026.08–11</dd></div><div><dt class="label">Team</dt><dd>TOBIG'S Multimodal/CV team · 4</dd></div><div><dt class="label">Role</dt><dd>Owned the detection models · comparison · selection · inference API</dd></div><div><dt class="label">Model</dt><dd>Image CLIP-L/14 · Face CLIP + Xception · Voice wav2vec2 XLS-R</dd></div></dl>
+<dl class="meta rv"><div><dt class="label">Period</dt><dd>2026.07–11</dd></div><div><dt class="label">Team</dt><dd>TOBIG'S Multimodal/CV team · 4</dd></div><div><dt class="label">Role</dt><dd>Owned the detection models · comparison · selection · inference API</dd></div><div><dt class="label">Model</dt><dd>Image CLIP-L/14 · Face CLIP + Xception · Voice wav2vec2 XLS-R</dd></div></dl>
 <div class="body">
 <p class="rv">For an investment-fraud detection service (a browser extension), I owned the module that decides whether an image, face video or voice is <b>synthetic</b>. We needed a model that holds up on <b>data it has never seen</b>, not one that scores well on its training data, so the AUC on external datasets not used for training was the first criterion.</p>
 <figure class="fig rv"><div class="fig-box"><div class="fig-part"><div class=fig-head><span class=h>External AUC</span><span class=r>Datasets not used for training</span></div><div id="f-auc"></div></div></div><figcaption>All three modalities were measured on external data. The dashed line at 0.5 is chance.</figcaption></figure>

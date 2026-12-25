@@ -91,7 +91,7 @@ INDEX = dict(title='이보민 · Data Scientist', desc='이보민의 데이터 �
     <p>저는 수치가 좋아 보일 때 그 이유부터 확인하는 사람입니다. 모델과 실험이 내놓은 숫자를 그대로 받아들이지 않고, 어디서 새어 들어온 단서가 있는지 결론을 뒤집을 조건은 없는지 먼저 따집니다.</p>
     <p>딥페이크 탐지에서는 진짜와 가짜 이미지의 파일 형식이 달라, 모델이 합성 흔적 대신 저장 형식을 보고 있었습니다. 형식을 맞춰 다시 저장하자 주파수만 보는 기준 모델의 AUC는 0.49, 우연과 다를 바 없는 수치로 떨어졌습니다. 그 뒤 후보 12종을 처음 보는 데이터로 다시 세워 골랐습니다.</p>
     <p>항공 엔진 정비 시점 예측에서는 15~20% 개선이 한 번만 크게 나왔습니다. 스케일러와 특징 선택기가 평가 데이터까지 보고 학습한 탓이었고, 학습 폴드 안에서만 학습하도록 고치자 개선 효과는 사라졌습니다. 숙박 앱 A/B 테스트에서는 결과를 보기 전에 판정 규칙을 고정해, 12일차에 멈췄다면 뒤집혔을 결론을 막았습니다.</p>
-    <p>서울시립대학교에서 도시행정학과 통계학을 전공하고 있습니다(2027.02 졸업 예정).<br>이렇게 믿고 쓸 수 있는 분석과 모델을 만드는 일을 하고 싶습니다.<br>2027년 3월에는 연세대학교 통계데이터사이언스학과 석사과정에 입학할 예정입니다.</p>
+    <p>서울시립대학교에서 도시행정학과 통계학을 전공하고 있습니다(2027.02 졸업).<br>이렇게 믿고 쓸 수 있는 분석과 모델을 만드는 일을 하고 싶습니다.<br>2027년 3월에는 연세대학교 통계데이터사이언스학과 석사과정에 입학할 예정입니다.</p>
   </div>
   <div class="tags"><span class="tag">실험 설계</span><span class="tag">모델 평가와 검증</span><span class="tag">통계 모델링</span><span class="tag">LLM 서비스</span></div>
 </section>
@@ -123,7 +123,7 @@ CV_PAGE = dict(title='CV · 이보민', desc='이보민의 경력 · 학력 · �
     <li><time>2025.09–12</time><span>국토교통부 토지정책과 청년인턴</span><span class="r"></span></li>
     <li><time>2025.01–05</time><span>Tampere University 교환학생 · 핀란드</span><span class="r"></span></li>
     <li><time>2024.03–25.02</time><span>통계청 대학생 기자단 16기</span><span class="r">통계 콘텐츠 기사</span></li>
-    <li><time>2022.03–27.02</time><span>서울시립대학교 도시행정학 · 통계학 (2027.02 졸업 예정)</span><span class="r">GPA 4.19 / 4.5</span></li>
+    <li><time>2022.03–27.02</time><span>서울시립대학교 도시행정학 · 통계학 (2027.02 졸업)</span><span class="r">GPA 4.19 / 4.5</span></li>
   </ul>
 </section>
 
@@ -190,7 +190,7 @@ PAGES = {}
 PAGES['p01.html'] = dict(title='Deepfake Detection', desc='멀티모달 딥페이크 탐지 모듈 · 처음 보는 데이터에서의 성능으로 모델 선정',
  prev=('more.html#p08', 'P08 Influence'), next=('p02.html', 'P02 Predictive Maintenance'),
  body=top('P01', 'Main', 'Deepfake Detection', '멀티모달 딥페이크 탐지 모듈', [],
-  [('Period', '2026.08–11'), ('Team', "TOBIG'S 멀티모달/CV 팀 · 4명"), ('Role', '딥페이크 탐지 모델 전담 · 비교 · 선정 · 추론 API'), ('Model', '이미지 CLIP-L/14 · 얼굴 CLIP + Xception · 음성 wav2vec2 XLS-R')]) + f'''
+  [('Period', '2026.07–11'), ('Team', "TOBIG'S 멀티모달/CV 팀 · 4명"), ('Role', '딥페이크 탐지 모델 전담 · 비교 · 선정 · 추론 API'), ('Model', '이미지 CLIP-L/14 · 얼굴 CLIP + Xception · 음성 wav2vec2 XLS-R')]) + f'''
 <div class="body">
 <p class="rv">투자 사기 탐지 서비스(브라우저 확장)에서 이미지 · 얼굴 영상 · 음성이 <b>합성인지</b> 판별하는 모듈을 맡았습니다. 학습 데이터에서 잘 맞히는 모델보다 <b>처음 보는 데이터</b>에서 성능이 유지되는 모델이 필요했기 때문에, 학습에 쓰지 않은 외부 데이터셋의 AUC를 1순위 기준으로 삼았습니다.</p>
 {fig([('외부 데이터 AUC', '학습에 쓰지 않은 데이터셋', '<div id="f-auc"></div>')], '세 모달리티 모두 외부 데이터에서 측정했습니다. 점선 0.5는 우연 수준입니다.')}
@@ -251,7 +251,7 @@ PAGES['p02.html'] = dict(title='Predictive Maintenance', desc='엔진 잔여수�
  prev=('p01.html', 'P01 Deepfake Detection'), next=('p03.html', 'P03 Pill Finder'),
  body=top('P02', 'Main', 'Predictive Maintenance', '엔진 잔여수명 확률 예측 · 정비 시점 결정',
   [stag('GitHub', 'https://github.com/leebomin/jejuairline', '{GH}')],
-  [('Period', '2026.06–07'), ('Team', '미래내일 일경험 · 항공우주산학융합원 × 제주항공 · 4명'), ('Role', '팀장 · 1D-CNN 앙상블 · conformal 공동 구현 · 보고서'), ('Model', '1D-CNN 앙상블 + conformal · 우도비 베이즈 결합')],
+  [('Period', '2026.06–07'), ('Team', '미래내일 일경험 · 항공우주산학융합원 × 제주항공 · 4명'), ('Role', '팀장 · 초기 모델 탐색과 검증 · 보고서 · 1D-CNN 앙상블 · conformal 구현 지원'), ('Model', '1D-CNN 앙상블 + conformal · 우도비 베이즈 결합')],
   award='에어로AI트랙 경진대회 동상 · 2026.07') + f'''
 <p class="scope rv"><span class="label">Scope</span>운영 배포가 아닌 PoC입니다. N-CMAPSS는 NASA 시뮬레이션 데이터이고, 엔진 34대 정책 시뮬레이션은 표본이 작아 참고치로만 봅니다.</p>
 <div class="body">
@@ -261,8 +261,8 @@ PAGES['p02.html'] = dict(title='Predictive Maintenance', desc='엔진 잔여수�
 {h2('What I did', '한 일')}
 <ol class="steps rv">
 <li>한 실행에서만 크게 보인 15~20% 개선이 <b>데이터 누수</b>였음을 찾았습니다.</li>
-<li>1D-CNN 앙상블의 예측 분포를 conformal로 보정해, 90% 구간이 실제로 <b>0.902</b>를 덮는 것을 확인했습니다.</li>
-<li>보정된 확률로 정비 시점을 정해 시뮬레이션 정비 전 고장 확률을 <span class="hl">19.6% → 11.9%</span>로 낮췄습니다.</li>
+<li>1D-CNN 앙상블과 conformal 보정 구현을 지원했습니다. 보정한 90% 구간은 실제로 <b>0.902</b>를 덮었습니다.</li>
+<li>팀은 보정된 확률로 정비 시점을 정해 시뮬레이션 정비 전 고장 확률을 <span class="hl">19.6% → 11.9%</span>로 낮췄습니다.</li>
 </ol>
 {fig([('90% 예측 구간 커버리지', '', '<div id="f-cov"></div><p class="fig-note">“90% 구간”이라고 예측한 범위 안에 실제 잔여수명의 90.2%가 들어왔습니다.</p>'),
       ('정책 시뮬레이션 · 엔진 34대 · 참고치', '칸 하나 = 엔진 1대', rowfig('평균 기반', '34,34,34,f', '1 / 34').replace('data-cells="34,34,34,f"', 'id="e-a"') + rowfig('확률 기반', '34,34,34,f', '0 / 34') + '<p class="fig-note">× = 정비 전에 고장 난 엔진. 1대 차이라 단독 근거로 쓰지 않았습니다.</p>')])}
