@@ -38,7 +38,7 @@ INDEX = dict(title='Bomin Lee · Data Scientist', desc='Data analysis portfolio 
     <p>When a number looks good, I check why before I trust it. I do not take model or experiment results at face value: I first ask which cue leaked in, and what condition would flip the conclusion.</p>
     <p>In deepfake detection, real and fake images were saved in different file formats, so the model read the format instead of the traces of synthesis. After re-saving everything in one format, the frequency-only baseline fell to AUC 0.49, no better than chance. I then re-ran the 12 candidates on data they had never seen and picked from there.</p>
     <p>In aircraft engine maintenance timing, a 15-20% gain appeared in one run only. The scaler and feature selector had been fitted on the evaluation data; once they were fitted inside the training folds alone, the gain disappeared. In an accommodation app A/B test, I fixed the decision rule before looking at the results, which kept me from a conclusion that would have flipped had I stopped on day 12.</p>
-    <p>I study Urban Administration and Statistics at the University of Seoul (graduating Feb 2027).<br>This is how I want to build analyses and models people can trust.</p>
+    <p>I study Urban Administration and Statistics at the University of Seoul (graduating Feb 2027).<br>This is how I want to build analyses and models people can trust.<br>In March 2027 I am due to start a master’s program in statistics and data science at Yonsei University.</p>
   </div>
   <div class="tags"><span class="tag">Experiment design</span><span class="tag">Model evaluation · validation</span><span class="tag">Statistical modeling</span><span class="tag">LLM services</span></div>
 </section>
@@ -60,6 +60,7 @@ CV_PAGE = dict(title='CV · Bomin Lee', desc='Experience, education, skills and 
 <section class="sec" id="experience" style="padding-top:0">
   <h2 class="sec-t">Experience</h2>
   <ul class="rows rv">
+    <li><time>2027.03–</time><span>Master’s program in Statistics and Data Science, Yonsei University (starting Mar 2027)</span><span class="r"></span></li>
     <li><time>2026.08–</time><span>TOBIG'S 26th cohort · DA track · Multimodal/CV team</span><span class="r">P01 · P04 · P05</span></li>
     <li><time>2026.06–11</time><span>AI Agent Bootcamp · incl. NAVER Cloud course</span><span class="r">P03</span></li>
     <li><time>2026.06–07</time><span>Future Work Experience · Aerospace Industry-Academia Institute × Jeju Air</span><span class="r">P02 · Bronze</span></li>
@@ -85,7 +86,7 @@ CV_PAGE = dict(title='CV · Bomin Lee', desc='Experience, education, skills and 
     <div><b>Experiment design</b><span>A/B test decision rules (SRM, MDE, confidence intervals)</span></div>
     <div><b>ML · DL</b><span>Comparing and selecting multimodal detectors (CLIP, 1D-CNN)</span></div>
     <div><b>LLM · RAG</b><span>Document-grounded answers and judgment experiments (RAG, MCP, ChromaDB, Ollama)</span></div>
-    <div><b>Certificates</b><span>ADsP · SQLD · TEPS 363 · OPIc IH</span></div>
+    <div><b>Certificates</b><span>Engineer Information Processing · ADsP · SQLD · TEPS 363 · OPIc IH</span></div>
   </div>
 </section>
 

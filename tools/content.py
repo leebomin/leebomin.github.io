@@ -67,6 +67,7 @@ PROJECTS = ''.join(_P)
 MAIN4 = ''.join(_P[:4])
 
 UPDATES = [
+  ('2026.12', '정보처리기사 취득'),
   ('2026.11', '알약 찾기 도우미(P03) 데모 완성'),
   ('2026.10', "TOBIG'S A/B 테스트 과제(P04)"),
   ('2026.08', "TOBIG'S 26기 · 멀티모달/CV 팀 합류"),
@@ -90,7 +91,7 @@ INDEX = dict(title='이보민 · Data Scientist', desc='이보민의 데이터 �
     <p>저는 수치가 좋아 보일 때 그 이유부터 확인하는 사람입니다. 모델과 실험이 내놓은 숫자를 그대로 받아들이지 않고, 어디서 새어 들어온 단서가 있는지 결론을 뒤집을 조건은 없는지 먼저 따집니다.</p>
     <p>딥페이크 탐지에서는 진짜와 가짜 이미지의 파일 형식이 달라, 모델이 합성 흔적 대신 저장 형식을 보고 있었습니다. 형식을 맞춰 다시 저장하자 주파수만 보는 기준 모델의 AUC는 0.49, 우연과 다를 바 없는 수치로 떨어졌습니다. 그 뒤 후보 12종을 처음 보는 데이터로 다시 세워 골랐습니다.</p>
     <p>항공 엔진 정비 시점 예측에서는 15~20% 개선이 한 번만 크게 나왔습니다. 스케일러와 특징 선택기가 평가 데이터까지 보고 학습한 탓이었고, 학습 폴드 안에서만 학습하도록 고치자 개선 효과는 사라졌습니다. 숙박 앱 A/B 테스트에서는 결과를 보기 전에 판정 규칙을 고정해, 12일차에 멈췄다면 뒤집혔을 결론을 막았습니다.</p>
-    <p>서울시립대학교에서 도시행정학과 통계학을 전공하고 있습니다(2027.02 졸업 예정).<br>이렇게 믿고 쓸 수 있는 분석과 모델을 만드는 일을 하고 싶습니다.</p>
+    <p>서울시립대학교에서 도시행정학과 통계학을 전공하고 있습니다(2027.02 졸업 예정).<br>이렇게 믿고 쓸 수 있는 분석과 모델을 만드는 일을 하고 싶습니다.<br>2027년 3월에는 연세대학교 통계데이터사이언스학과 석사과정에 입학할 예정입니다.</p>
   </div>
   <div class="tags"><span class="tag">실험 설계</span><span class="tag">모델 평가와 검증</span><span class="tag">통계 모델링</span><span class="tag">LLM 서비스</span></div>
 </section>
@@ -115,6 +116,7 @@ CV_PAGE = dict(title='CV · 이보민', desc='이보민의 경력 · 학력 · �
 <section class="sec" id="experience" style="padding-top:0">
   <h2 class="sec-t">Experience</h2>
   <ul class="rows rv">
+    <li><time>2027.03–</time><span>연세대학교 통계데이터사이언스학과 석사과정 (입학 예정)</span><span class="r"></span></li>
     <li><time>2026.08–</time><span>TOBIG'S 26기 · DA 트랙 · 멀티모달/CV 팀</span><span class="r">P01 · P04 · P05</span></li>
     <li><time>2026.06–11</time><span>AI 에이전트 부트캠프 · 네이버클라우드 과정 포함</span><span class="r">P03</span></li>
     <li><time>2026.06–07</time><span>미래내일 일경험 · 항공우주산학융합원 × 제주항공</span><span class="r">P02 · 동상</span></li>
@@ -140,7 +142,7 @@ CV_PAGE = dict(title='CV · 이보민', desc='이보민의 경력 · 학력 · �
     <div><b>실험 설계</b><span>A/B 테스트 판정 규칙 설계 (SRM, MDE, 신뢰구간)</span></div>
     <div><b>ML · DL</b><span>멀티모달 탐지 모델 비교 · 선정 (CLIP, 1D-CNN)</span></div>
     <div><b>LLM · RAG</b><span>공식 문서 근거 응답과 판정 실험 (RAG, MCP, ChromaDB, Ollama)</span></div>
-    <div><b>자격 · 어학</b><span>ADsP · SQLD · TEPS 363 · OPIc IH</span></div>
+    <div><b>자격 · 어학</b><span>정보처리기사 · ADsP · SQLD · TEPS 363 · OPIc IH</span></div>
   </div>
 </section>
 
